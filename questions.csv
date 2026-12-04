@@ -15,17 +15,17 @@ L1_grammar,choice,"「リンゴとオレンジでは，どちらの方が好き�
 Which do you like better, apples ( ) oranges?
 空所に入る語句を選びなさい。",or,,and|or,"【解説】〈等位接続詞〉 完成した文：Which do you like better, apples or oranges?"
 L1_grammar,fill,"「急ぎなさい，そうしないとピアノのレッスンに遅れますよ。」 (1語)
-Hurry up, (     ) you'll be late for your piano lesson.",or,,,"【解説】完成した文：Hurry up, or you'll be late for your piano lesson."
+Hurry up, (     ) you'll be late for your piano lesson.",or,otherwise|or else,,"【解説】完成した文：Hurry up, or you'll be late for your piano lesson."
 L1_grammar,fill,"「その女性は貧しかったけれど，幸せでした。」 (1語)
-The woman was poor, (     ) she was happy.",but,,,"【解説】〈等位接続詞〉 完成した文：The woman was poor, but she was happy."
+The woman was poor, (     ) she was happy.",but,yet,,"【解説】〈等位接続詞〉 完成した文：The woman was poor, but she was happy."
 L1_grammar,fill,"「私の兄は札幌に住んでいて，姉は大阪に住んでいます。」 (1語)
 My brother lives in Sapporo, (     ) my sister lives in Osaka.",and,,,"【解説】〈等位接続詞〉 完成した文：My brother lives in Sapporo, and my sister lives in Osaka."
 L1_grammar,fill,"「私は疲れていたので，パーティーへ行きませんでした。」 (1語)
-I was tired, (     ) I didn't go to the party.",so,,,"【解説】〈等位接続詞〉 完成した文：I was tired, so I didn't go to the party."
+I was tired, (     ) I didn't go to the party.",so,and so,,"【解説】〈等位接続詞〉 完成した文：I was tired, so I didn't go to the party."
 L1_grammar,fill,"「私たちは 30 分待ちましたが，彼女は来ませんでした。」 (1語)
-We waited for thirty minutes, (     ) she didn't come.",but,,,"【解説】〈等位接続詞〉 完成した文：We waited for thirty minutes, but she didn't come."
+We waited for thirty minutes, (     ) she didn't come.",but,yet,,"【解説】〈等位接続詞〉 完成した文：We waited for thirty minutes, but she didn't come."
 L1_grammar,fill,"「雨が降っていたので，私たちは体育館でバスケットボールをしました。」 (1語)
-It was raining, (     ) we played basketball in the gym.",so,,,"【解説】〈等位接続詞〉 完成した文：It was raining, so we played basketball in the gym."
+It was raining, (     ) we played basketball in the gym.",so,and so,,"【解説】〈等位接続詞〉 完成した文：It was raining, so we played basketball in the gym."
 L1_grammar,fill,"「私たちの報告書はここで読むことができますし，あるいはあなたに送ることもできます。」 (1語)
 You can read our report here, (     ) we can send it to you.",or,,,"【解説】〈等位接続詞〉 完成した文：You can read our report here, or we can send it to you."
 L1_grammar,choice,"「騒がしくしないでください，そうしないと先生を呼びますよ。」
@@ -37,7 +37,7 @@ Study hard, ( ) you can get a good score.
 L1_grammar,fill,"「ケンが小さい時，父親はニューヨークにいました。」 (2語)
 (     ) Ken (     ) a little boy, his father was in New York.",When was,,,"【解説】完成した文：When Ken was a little boy, his father was in New York."
 L1_grammar,fill,"「今朝私が起きた時，雪が降っていました。」 (1語)
-(     ) I got up this morning, it was snowing.",When,,,"【解説】〈‘時’を表す接続詞〉 完成した文：When I got up this morning, it was snowing."
+(     ) I got up this morning, it was snowing.",When,As,,"【解説】〈‘時’を表す接続詞〉 完成した文：When I got up this morning, it was snowing."
 L1_grammar,fill,"「私の父はスペインへ行った時，中学生でした。」 (1語)
 My father was a junior high school student (     ) he went to Spain.",when,,,【解説】〈‘時’を表す接続詞〉 完成した文：My father was a junior high school student when he went to Spain.
 L1_grammar,fill,"「アンは学校へ行く前にいつも朝食を食べます。」 (2語)
@@ -62,21 +62,21 @@ We went to the department store ( ) we saw the movie.
 L1_grammar,fill,"「テレビゲームをする前に宿題をやりましょう。」 (1語)
 Let's do our homework (     ) we play video games.",before,,,【解説】〈‘時’を表す接続詞〉 完成した文：Let's do our homework before we play video games.
 L1_grammar,fill,"「父が朝食を食べている間に私は新聞を読みました。」 (1語)
-(     ) my father was eating breakfast, I read the newspaper.",While,,,"【解説】〈‘時’を表す接続詞〉 完成した文：While my father was eating breakfast, I read the newspaper."
+(     ) my father was eating breakfast, I read the newspaper.",While,As|When,,"【解説】〈‘時’を表す接続詞〉 完成した文：While my father was eating breakfast, I read the newspaper."
 L1_grammar,fill,"「私は部屋を掃除してから外出します。」 (1語)
 I'll go out (     ) I clean my room.",after,,,【解説】〈‘時’を表す接続詞〉 完成した文：I'll go out after I clean my room.
 L1_grammar,fill,"「オンラインで物を買う前によく考えなさい。」 (1語)
 Think carefully (     ) you buy things online.",before,,,【解説】〈‘時’を表す接続詞〉 完成した文：Think carefully before you buy things online.
 L1_grammar,fill,"「日本にいる間にお好み焼きを食べてみてください。」 (1語)
-Try okonomiyaki (     ) you are in Japan.",while,,,【解説】〈‘時’を表す接続詞〉 完成した文：Try okonomiyaki while you are in Japan.
+Try okonomiyaki (     ) you are in Japan.",while,when,,【解説】〈‘時’を表す接続詞〉 完成した文：Try okonomiyaki while you are in Japan.
 L1_grammar,fill,"「この湖はなんと美しいのでしょう。」 (3語)
 (     ) (     ) this lake (     )!",How beautiful is,,,【解説】完成した文：How beautiful this lake is!
 L1_grammar,fill,"「今日はなんてよい天気なのでしょう。」 (2語)
-(     ) (     ) weather we are having today!",What nice,What good,,【解説】完成した文：What nice weather we are having today!
+(     ) (     ) weather we are having today!",What nice,What good|What lovely|What fine|What wonderful|What beautiful|What great,,【解説】完成した文：What nice weather we are having today!
 L1_grammar,fill,"「あれらの木々はなんと高いのでしょう。」 (2語)
-(     ) (     ) those trees are!",How tall,How high,,【解説】〈How で始まる感嘆文〉 完成した文：How tall those trees are!
+(     ) (     ) those trees are!",How tall,How high|How big,,【解説】〈How で始まる感嘆文〉 完成した文：How tall those trees are!
 L1_grammar,fill,"「あなたのお母さんはなんと注意深く運転するのでしょう。」 (2語)
-(     ) (     ) your mother drives!",How carefully,,,【解説】完成した文：How carefully your mother drives!
+(     ) (     ) your mother drives!",How carefully,How safely|How cautiously,,【解説】完成した文：How carefully your mother drives!
 L1_grammar,fill,"「これはなんと古い本でしょう。」 (1語)
 (     ) an old book this is!",What,,,【解説】〈What で始まる感嘆文〉 完成した文：What an old book this is!
 L1_grammar,fill,"「彼はなんと高い時計を買ったのでしょう。」 (1語)
@@ -95,7 +95,7 @@ L1_grammar,fill,"【全文入力】次の文を指示にしたがって書き換
 You made a delicious meal.
 （What で始まる感嘆文に）",What a delicious meal you made!,,,【解説】完成した文：What a delicious meal you made!
 L1_grammar,fill,"「私はタケシにメールを送りましたが，彼はそれを無視しました。なんと失礼だったのでしょう。」 (2語)
-I sent an e-mail to Takeshi, but he ignored it. How rude (     )!",he was,,,"【解説】〈〈主語＋動詞〉 完成した文：I sent an e-mail to Takeshi, but he ignored it. How rude he was!"
+I sent an e-mail to Takeshi, but he ignored it. How rude (     )!",he was,it was,,"【解説】〈〈主語＋動詞〉 完成した文：I sent an e-mail to Takeshi, but he ignored it. How rude he was!"
 L1_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 Those boys are talking loudly.
 （How で始まる感嘆文に）",How loudly those boys are talking!,,,【解説】完成した文：How loudly those boys are talking!
@@ -106,13 +106,13 @@ L1_grammar,fill,"「ブライアンは私の家までかばんを運んでくれ
 （2語）語群：he was / it is / she is / they are / we are
 Brian carried my bag to my house. What a nice boy (     )!",he was,,,【解説】〈〈主語＋動詞〉 完成した文：Brian carried my bag to my house. What a nice boy he was!
 L2_grammar,fill,"「もしコンサートのチケットを持っているのなら，一緒に行きましょう。」 (1語)
-(     ) you have a ticket for the concert, let's go together.",If,,,"【解説】〈‘条件・仮定’を表す接続詞〉 完成した文：If you have a ticket for the concert, let's go together."
+(     ) you have a ticket for the concert, let's go together.",If,Since|As,,"【解説】〈‘条件・仮定’を表す接続詞〉 完成した文：If you have a ticket for the concert, let's go together."
 L2_grammar,fill,"「私が誕生日を忘れていたので，アンは腹を立てていました。」 (2語)
-Ann was angry (     ) I (     ) her birthday.",because forgot,,,【解説】完成した文：Ann was angry because I forgot her birthday.
+Ann was angry (     ) I (     ) her birthday.",because forgot,since forgot|as forgot,,【解説】完成した文：Ann was angry because I forgot her birthday.
 L2_grammar,fill,"「もしあなたが私たちの町へ来たら，楽しい時を過ごせるでしょう。」 (1語)
 (     ) you come to our town, you will have a good time.",If,,,"【解説】〈‘条件・仮定’を表す接続詞〉 完成した文：If you come to our town, you will have a good time."
 L2_grammar,fill,"「ジョンが時間通りに着かなかったので，私たちは電車に乗り遅れました。」 (2語)
-(     ) John (     ) arrive on time, we missed the train.",Because didn't,,,"【解説】完成した文：Because John didn't arrive on time, we missed the train."
+(     ) John (     ) arrive on time, we missed the train.",Because didn't,Since didn't|As didn't,,"【解説】完成した文：Because John didn't arrive on time, we missed the train."
 L2_grammar,fill,"「もし彼が来なければ，私たちはこのコンピューターを使うことができません。」 (2語)
 We can't use this computer (     ) he (     ) come.",if doesn't,,,【解説】完成した文：We can't use this computer if he doesn't come.
 L2_grammar,choice,"「明日天気がよかったら，釣りに行きましょう。」
@@ -125,13 +125,13 @@ L2_grammar,choice,"「家に着いたら，電話します。」
 I'll call you ( ) I get home.
 空所に入る語句を選びなさい。",when,,so|when|while,【解説】〈‘条件・仮定’を表す接続詞〉 完成した文：I'll call you when I get home.
 L2_grammar,fill,"「私は新しいスマートフォンを手に入れたのでとてもうれしいです。」 (1語)
-I'm very happy (     ) I got a new smartphone.",because,,,【解説】〈‘原因・理由’を表す接続詞〉 完成した文：I'm very happy because I got a new smartphone.
+I'm very happy (     ) I got a new smartphone.",because,since|as,,【解説】〈‘原因・理由’を表す接続詞〉 完成した文：I'm very happy because I got a new smartphone.
 L2_grammar,sort,"「消しゴムを持っていないのなら，この消しゴムを使いなさい。」
 Use this eraser [ ＿＿＿ ] one.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",if you don't have,,don't|have|if|you,【解説】完成した文：Use this eraser if you don't have one.
 L2_grammar,fill,"「ジェーンは病気なので今日は欠席です。」 (1語)
-(     ) Jane is sick, she is absent from school today.",Because,,,"【解説】〈‘原因・理由’を表す接続詞〉 完成した文：Because Jane is sick, she is absent from school today."
+(     ) Jane is sick, she is absent from school today.",Because,Since|As,,"【解説】〈‘原因・理由’を表す接続詞〉 完成した文：Because Jane is sick, she is absent from school today."
 L2_grammar,sort,"「お金がなかったので，彼は映画を見に行きませんでした。」
 He didn't go to the movies [ ＿＿＿ ] no money.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -155,7 +155,7 @@ Do you think ( ) John can use this computer?
 L2_grammar,fill,"「彼は，私が泳げないことを知っています。」 (2語)
 He (     ) (     ) I can't swim.",knows that,,,【解説】完成した文：He knows that I can't swim.
 L2_grammar,fill,"「ジャネットは，自分はその仕事ができると信じていました。」 (2語)
-Janet believed that she (     ) (     ) the job.",could do,,,【解説】完成した文：Janet believed that she could do the job.
+Janet believed that she (     ) (     ) the job.",could do,could handle|could manage,,【解説】完成した文：Janet believed that she could do the job.
 L2_grammar,choice,"「私は明日，晴れるとよいと思います。」
 I hope ( ) it will be sunny tomorrow.
 空所に入る語句を選びなさい。",that,,if|that|when,【解説】〈接続詞 that〉 完成した文：I hope that it will be sunny tomorrow.
@@ -167,12 +167,12 @@ Canada is a large country.
 L2_grammar,fill,"「私はメアリーがとても親切だということを知っています。」 (1語)
 I know that Mary (     ) very kind.",is,,,【解説】〈接続詞 that に導かれる節〉 完成した文：I know that Mary is very kind.
 L2_grammar,fill,"「あなたはリサが明日，バドミントンをすると思いますか。」 (2語)
-Do you think that Lisa (     ) (     ) badminton tomorrow?",will play,,,【解説】〈接続詞 that に導かれる節〉 完成した文：Do you think that Lisa will play badminton tomorrow?
+Do you think that Lisa (     ) (     ) badminton tomorrow?",will play,is going to play,,【解説】〈接続詞 that に導かれる節〉 完成した文：Do you think that Lisa will play badminton tomorrow?
 L2_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 My brother lives in Akita.
 （ Ken doesn’t know ）",Ken doesn't know that my brother lives in Akita.,Ken doesn't know my brother lives in Akita.,,【解説】完成した文：Ken doesn't know that my brother lives in Akita.
 L2_grammar,fill,"「私の弟は納豆が好きだと言います。」 (1語)
-My little brother (     ) that he likes natto.",says,,,【解説】〈接続詞 that に導かれる節〉 完成した文：My little brother says that he likes natto.
+My little brother (     ) that he likes natto.",says,said,,【解説】〈接続詞 that に導かれる節〉 完成した文：My little brother says that he likes natto.
 L2_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 Nancy will come to the party.
 （ I thought ）",I thought that Nancy would come to the party.,I thought Nancy would come to the party.,,【解説】完成した文：I thought that Nancy would come to the party.
@@ -189,7 +189,7 @@ Did you [ ＿＿＿ ] was interesting?
 L2_grammar,fill,"「A：コーヒーを入れましょうか。 B：はい，お願いします。」 (1語)
 A： (     ) I make some coffee for you? B：Yes, please.",Shall,,,"【解説】〈‘提案・勧誘’や‘申し出’を表す表現〉 完成した文：A：Shall I make some coffee for you? B：Yes, please."
 L2_grammar,fill,"「A：テレビを見ませんか。 B：いいえ，やめておきましょう。音楽を聞きましょう。」 (2語)
-A： (     ) (     ) watch TV? B：No, let's not. Let's listen to music.",Shall we,,,"【解説】〈‘提案・勧誘’や‘申し出’を表す表現〉 完成した文：A：Shall we watch TV? B：No, let's not. Let's listen to music."
+A： (     ) (     ) watch TV? B：No, let's not. Let's listen to music.",Shall we,Why don't we,,"【解説】〈‘提案・勧誘’や‘申し出’を表す表現〉 完成した文：A：Shall we watch TV? B：No, let's not. Let's listen to music."
 L2_grammar,fill,"(1語)
 A：Shall I wash the car? B：Yes, (     ). It's in front of the house.",please,,,"【解説】完成した文：A：Shall I wash the car? B：Yes, please. It's in front of the house."
 L2_grammar,choice,"「A：ここに名前を書いてもらえますか。 B：わかりました。」
@@ -198,20 +198,20 @@ A：( ) you write your name here? B：Sure.
 L2_grammar,fill,"「私は今朝，駅まで歩いて行かなければなりませんでした。」 (3語)
 I (     ) (     ) (     ) to the station this morning.",had to walk,,,【解説】完成した文：I had to walk to the station this morning.
 L2_grammar,fill,"「今日の午後，一緒に日本の料理を作りませんか。」 (3語)
-(     ) (     ) (     ) Japanese food together this afternoon?",Shall we cook,Shall we make,,【解説】完成した文：Shall we cook Japanese food together this afternoon?
+(     ) (     ) (     ) Japanese food together this afternoon?",Shall we cook,Shall we make|Why don't we cook|Why don't we make|Shall we prepare,,【解説】完成した文：Shall we cook Japanese food together this afternoon?
 L2_grammar,choice,"「A：ドアを開けてくれますか。 B：いいですよ。」
 A：( ) you open the door? B：All right.
 空所に入る語句を選びなさい。",Will,,May|Will,【解説】〈‘依頼’ や‘勧誘’を表す表現〉 完成した文：A：Will you open the door? B：All right.
 L2_grammar,fill,"「名前はインクで書くべきですよ。」 (2語)
-You (     ) (     ) your name in ink.",should write,,,【解説】完成した文：You should write your name in ink.
+You (     ) (     ) your name in ink.",should write,ought to write|must write,,【解説】完成した文：You should write your name in ink.
 L2_grammar,fill,"「私はこれらの本を読まなければなりません。」 (1語)
-I (     ) to read these books.",have,,,【解説】〈‘義務’ や‘必要’を表す表現〉 完成した文：I have to read these books.
+I (     ) to read these books.",have,need,,【解説】〈‘義務’ や‘必要’を表す表現〉 完成した文：I have to read these books.
 L2_grammar,fill,"「私の父は来月，新しい車を買わなければならないでしょう。」 (2語)
 My father (     ) have (     ) buy a new car next month.",will to,,,【解説】〈‘義務’ や‘必要’を表す表現〉 完成した文：My father will have to buy a new car next month.
 L2_grammar,fill,"「私はスミス先生にメールを送らなければなりませんでした。」 (2語)
 I (     ) (     ) send an e-mail to Ms. Smith.",had to,,,【解説】〈‘義務’ や‘必要’を表す表現〉 完成した文：I had to send an e-mail to Ms. Smith.
 L2_grammar,fill,"「毎日朝食を食べるべきですよ。」 (2語)
-You (     ) (     ) breakfast every day.",should eat,should have,,【解説】〈‘義務’ や‘必要’を表す表現〉 完成した文：You should eat breakfast every day.
+You (     ) (     ) breakfast every day.",should eat,should have|ought to eat|must eat|need to eat,,【解説】〈‘義務’ や‘必要’を表す表現〉 完成した文：You should eat breakfast every day.
 L2_grammar,fill,"次の文と同じ意味になるようにしなさい。（2語）
 Mika has to stay home today. 〈否定文に〉
 ➔ Mika (     ) (     ) to stay home today.",doesn't have,,,【解説】〈have to の否定文・疑問文〉 完成した文：Mika doesn't have to stay home today.
@@ -223,7 +223,7 @@ L3_grammar,fill,"「私は毎日，学校へ行きます。」 (2語)
 L3_grammar,fill,"「彼はとても速く走ります。」 (2語)
 (     ) (     ) very fast.",He runs,,,【解説】〈〈S ＋ V〉 完成した文：He runs very fast.
 L3_grammar,fill,"「メアリーはその時，とても悲しそうに見えました。」 (2語)
-Mary (     ) very (     ) then.",looked sad,appeared sad,,【解説】完成した文：Mary looked very sad then.
+Mary (     ) very (     ) then.",looked sad,appeared sad|seemed sad|looked unhappy|seemed unhappy|appeared unhappy,,【解説】完成した文：Mary looked very sad then.
 L3_grammar,fill,"「私はペンを持っています。」 (2語)
 I (     ) a (     ).",have pen,,,【解説】〈〈S ＋ V ＋ O〉 完成した文：I have a pen.
 L3_grammar,fill,"「ジムは放課後に野球をします。」 (2語)
@@ -231,35 +231,35 @@ Jim (     ) (     ) after school.",plays baseball,,,【解説】〈〈S ＋ V �
 L3_grammar,fill,"「このジュースは甘い味がします。」 (2語)
 This juice (     ) (     ).",tastes sweet,,,【解説】完成した文：This juice tastes sweet.
 L3_grammar,fill,"「彼の計画はおもしろそうに聞こえます。」 (2語)
-His plan (     ) (     ).",sounds interesting,,,【解説】完成した文：His plan sounds interesting.
+His plan (     ) (     ).",sounds interesting,sounds exciting|sounds fun,,【解説】完成した文：His plan sounds interesting.
 L3_grammar,fill,"「私は彼をとてもよく知っています。」 (2語)
 I (     ) (     ) very well.",know him,,,【解説】〈〈S ＋ V ＋ O〉 完成した文：I know him very well.
 L3_grammar,fill,"「私は今日，とても幸せな気分です。」 (2語)
-I (     ) so (     ) today.",feel happy,,,【解説】完成した文：I feel so happy today.
+I (     ) so (     ) today.",feel happy,feel glad|feel great|feel good,,【解説】完成した文：I feel so happy today.
 L3_grammar,fill,"「彼女の名前はミカです。」 (1語)
 Her name (     ) Mika.",is,,,【解説】〈〈S ＋ V ＋ C〉 完成した文：Her name is Mika.
 L3_grammar,fill,"「ケンは疲れているように見えます。」 (1語)
-Ken (     ) tired.",looks,,,【解説】〈〈S ＋ V ＋ C〉 完成した文：Ken looks tired.
+Ken (     ) tired.",looks,seems|appears,,【解説】〈〈S ＋ V ＋ C〉 完成した文：Ken looks tired.
 L3_grammar,fill,"「このお茶はいいにおいがします。」 (1語)
 This tea (     ) good.",smells,,,【解説】〈〈S ＋ V ＋ C〉 完成した文：This tea smells good.
 L3_grammar,fill,"「私の姉は看護師になりました。」 (1語)
 My sister (     ) a nurse.",became,,,【解説】〈〈S ＋ V ＋ C〉 完成した文：My sister became a nurse.
 L3_grammar,fill,"「今日彼は気分がとてもよい。」 (2語)
-He (     ) (     ) today.",feels great,,,【解説】完成した文：He feels great today.
+He (     ) (     ) today.",feels great,feels good|feels fine|feels wonderful|feels fantastic|feels excellent|feels terrific,,【解説】完成した文：He feels great today.
 L3_grammar,fill,"「砂糖を取っていただけませんか。」 (2語)
-Could you (     ) (     ) the sugar?",pass me,,,【解説】完成した文：Could you pass me the sugar?
+Could you (     ) (     ) the sugar?",pass me,give me|hand me|get me,,【解説】完成した文：Could you pass me the sugar?
 L3_grammar,fill,"「私はポールに T シャツをあげました。」 (1語)
-I (     ) Paul a T-shirt.",gave,,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：I gave Paul a T-shirt.
+I (     ) Paul a T-shirt.",gave,handed,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：I gave Paul a T-shirt.
 L3_grammar,fill,"「加藤先生は昨年，私たちに数学を教えてくれました。」 (2語)
 Mr. Kato (     ) math (     ) us last year.",taught to,,,【解説】完成した文：Mr. Kato taught math to us last year.
 L3_grammar,fill,"「ブラウン先生は私たちに英語を教えています。」 (1語)
 Ms. Brown (     ) us English.",teaches,,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：Ms. Brown teaches us English.
 L3_grammar,fill,"「私は，アンのために新しい辞書を選んであげなければなりません。」 (2語)
-I have to (     ) a new dictionary (     ) Ann.",choose for,,,【解説】完成した文：I have to choose a new dictionary for Ann.
+I have to (     ) a new dictionary (     ) Ann.",choose for,pick for|select for|find for,,【解説】完成した文：I have to choose a new dictionary for Ann.
 L3_grammar,fill,"「あなたの自転車を貸していただけますか。」 (1語)
-Would you (     ) me your bike?",lend,,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：Would you lend me your bike?
+Would you (     ) me your bike?",lend,loan,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：Would you lend me your bike?
 L3_grammar,fill,"「あなたは彼女に E メールを送りましたか。」 (1語)
-Did you (     ) her an e-mail?",send,,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：Did you send her an e-mail?
+Did you (     ) her an e-mail?",send,write,,【解説】〈S ＋ V ＋ O ＋ O〉 完成した文：Did you send her an e-mail?
 L3_grammar,fill,"「あなたの息子さんにおもちゃを作ってあげましょうか。」 (1語)
 Shall I make a toy (     ) your son?",for,,,【解説】〈S ＋ V ＋ O ＋ to〔for〕～（人）〉 完成した文：Shall I make a toy for your son?
 L3_grammar,fill,"次の文と同じ意味になるようにしなさい。（2語）
@@ -303,21 +303,21 @@ We found the movie very ( ).
 L3_grammar,fill,"「その少年は母親を怒らせました。」 (1語)
 The boy (     ) his mother angry.",made,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：The boy made his mother angry.
 L3_grammar,fill,"「ボブは自分の自転車を赤く塗りました。」 (2語)
-Bob (     ) his bike (     ).",painted red,,,【解説】完成した文：Bob painted his bike red.
+Bob (     ) his bike (     ).",painted red,colored red|coloured red,,【解説】完成した文：Bob painted his bike red.
 L3_grammar,fill,"「彼らは赤ちゃんをポールと名づけました。」 (1語)
-They (     ) their baby Paul.",named,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：They named their baby Paul.
+They (     ) their baby Paul.",named,called,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：They named their baby Paul.
 L3_grammar,fill,"「この物語は私を幸せにします。」 (2語)
 This story (     ) me (     ).",makes happy,,,【解説】完成した文：This story makes me happy.
 L3_grammar,fill,"「私たちはふだん彼女をリナちゃんと呼びます。」 (2語)
 We usually (     ) (     ) Rina-chan.",call her,,,【解説】完成した文：We usually call her Rina-chan.
 L3_grammar,fill,"「彼をひとりにしておいてあげましょう。」 (1語)
-Let's (     ) him alone.",leave,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：Let's leave him alone.
+Let's (     ) him alone.",leave,let,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：Let's leave him alone.
 L3_grammar,fill,"「私たちは彼をキャプテンに選ぶつもりです。」 (2語)
-We will (     ) him (     ).",elect captain,,,【解説】完成した文：We will elect him captain.
+We will (     ) him (     ).",elect captain,choose captain|make captain|pick captain|select captain|name captain,,【解説】完成した文：We will elect him captain.
 L3_grammar,fill,"「私たちは，そのホテルは高すぎるとわかりました。」 (1語)
-We (     ) the hotel too expensive.",found,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：We found the hotel too expensive.
+We (     ) the hotel too expensive.",found,thought|considered|felt|believed,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：We found the hotel too expensive.
 L3_grammar,fill,"「部屋を暖かいままにしておいてください。」 (2語)
-Please (     ) the room (     ).",keep warm,,,【解説】完成した文：Please keep the room warm.
+Please (     ) the room (     ).",keep warm,leave warm,,【解説】完成した文：Please keep the room warm.
 L3_grammar,fill,"「あなたはお姉さんを何と呼びますか。」 (2語)
 (     ) do you (     ) your sister?",What call,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：What do you call your sister?
 L4_grammar,choice,"「私はテレビでサッカーの試合を見るのが好きです。」
@@ -326,11 +326,11 @@ I like ( ) soccer games on TV.
 L4_grammar,fill,"「その老婦人はその物語を語り始めました。」 (2語)
 The old lady (     ) (     ) tell the story.",began to,started to,,【解説】完成した文：The old lady began to tell the story.
 L4_grammar,fill,"「毎朝朝食を食べることは大切です。」 (2語)
-(     ) (     ) breakfast every morning is important.",To have,To eat,,【解説】完成した文：To have breakfast every morning is important.
+(     ) (     ) breakfast every morning is important.",To have,To eat|Eating|Having,,【解説】完成した文：To have breakfast every morning is important.
 L4_grammar,fill,"「果物を召し上がりませんか。」 (3語)
 (     ) (     ) like (     ) have some fruit?",Would you to,,,【解説】完成した文：Would you like to have some fruit?
 L4_grammar,fill,"「私の夢はオーストラリアへ旅行に行くことです。」 (2語)
-My dream is (     ) (     ) a trip to Australia.",to take,to make,,【解説】完成した文：My dream is to take a trip to Australia.
+My dream is (     ) (     ) a trip to Australia.",to take,to make|to have,,【解説】完成した文：My dream is to take a trip to Australia.
 L4_grammar,fill,"【全文入力】例にならって、「…したい（と思う）」または「…するのが好きだ」という意味を表す文を書きなさい。
 ( I / want / read this comic book )
 （例）( I / want / buy this cap ) → I want to buy this cap.",I want to read this comic book.,,,【解説】完成した文：I want to read this comic book.
@@ -338,16 +338,16 @@ L4_grammar,fill,"【全文入力】例にならって、「…したい（と思
 ( My sister / like / ski in winter )
 （例）( I / want / buy this cap ) → I want to buy this cap.",My sister likes to ski in winter.,,,【解説】完成した文：My sister likes to ski in winter.
 L4_grammar,fill,"「彼らは一緒に歌い始めました。」 (2語)
-They began (     ) (     ) together.",to sing,,,【解説】〈名詞用法の不定詞：目的語になる場合〉 完成した文：They began to sing together.
+They began (     ) (     ) together.",to sing,singing,,【解説】〈名詞用法の不定詞：目的語になる場合〉 完成した文：They began to sing together.
 L4_grammar,fill,"「彼女はピアノを弾くのが好きです。」 (2語)
-She likes (     ) (     ) the piano.",to play,,,【解説】〈名詞用法の不定詞：目的語になる場合〉 完成した文：She likes to play the piano.
+She likes (     ) (     ) the piano.",to play,playing,,【解説】〈名詞用法の不定詞：目的語になる場合〉 完成した文：She likes to play the piano.
 L4_grammar,fill,"【全文入力】例にならって、「…したい（と思う）」または「…するのが好きだ」という意味を表す文を書きなさい。
 ( She / want / have a dog )
 （例）( I / want / buy this cap ) → I want to buy this cap.",She wants to have a dog.,,,【解説】完成した文：She wants to have a dog.
 L4_grammar,fill,"「このコンピューターを使いたいのですが。」 (2語)
 I would like (     ) (     ) this computer.",to use,,,【解説】〈名詞用法の不定詞：目的語になる場合〉 完成した文：I would like to use this computer.
 L4_grammar,fill,"「よい本を読むことは大切です。」 (2語)
-(     ) (     ) good books is important.",To read,,,【解説】〈名詞用法の不定詞：主語になる場合〉 完成した文：To read good books is important.
+(     ) (     ) good books is important.",To read,Reading,,【解説】〈名詞用法の不定詞：主語になる場合〉 完成した文：To read good books is important.
 L4_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 I like to play the guitar.
 （I を Tom に変えて）",Tom likes to play the guitar.,,,【解説】完成した文：Tom likes to play the guitar.
@@ -356,7 +356,7 @@ His plan is (     ) (     ) Mt. Fuji during the summer vacation.",to climb,,,【
 L4_grammar,fill,"「私の夢は沖縄に住むことです。」 (2語)
 My dream is (     ) (     ) in Okinawa.",to live,,,【解説】〈名詞用法の不定詞：補語になる場合〉 完成した文：My dream is to live in Okinawa.
 L4_grammar,fill,"(1語)
-A：Why do you study Spanish? B： (     ) communicate with my friend from Spain.",To,,,【解説】完成した文：A：Why do you study Spanish? B：To communicate with my friend from Spain.
+A：Why do you study Spanish? B： (     ) communicate with my friend from Spain.",To,In order to|So as to,,【解説】完成した文：A：Why do you study Spanish? B：To communicate with my friend from Spain.
 L4_grammar,choice,"「私は朝食を作るために早く起きました。」
 I got up early to ( ) breakfast.
 空所に入る語句を選びなさい。",make,,made|make|makes,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：I got up early to make breakfast.
@@ -366,28 +366,28 @@ L4_grammar,choice,"「彼は一緒に勉強するために友だちを訪ねま�
 He visited his friend ( ) with him.
 空所に入る語句を選びなさい。",to study,,studied|studies|to study,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：He visited his friend to study with him.
 L4_grammar,fill,"「ユウジは先月，スキーをするために北海道へ行きました。」 (2語)
-Yuji went to Hokkaido (     ) (     ) last month.",to ski,,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：Yuji went to Hokkaido to ski last month.
+Yuji went to Hokkaido (     ) (     ) last month.",to ski,in order to ski|so as to ski,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：Yuji went to Hokkaido to ski last month.
 L4_grammar,sort,"「彼は私たちを手伝うためにここへ来てくれました。」
 He came here [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",to help us,,help|to|us,【解説】完成した文：He came here to help us.
 L4_grammar,fill,"「私は試験に合格するために一生懸命勉強しなければなりません。」 (2語)
-I must study hard (     ) (     ) the exam.",to pass,,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：I must study hard to pass the exam.
+I must study hard (     ) (     ) the exam.",to pass,in order to pass|so as to pass,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：I must study hard to pass the exam.
 L4_grammar,sort,"「私の兄は医者になるために一生懸命勉強しました。」
 My brother studied hard [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",to be a doctor,,a doctor|be|to,【解説】完成した文：My brother studied hard to be a doctor.
 L4_grammar,fill,"「私は雑誌を何冊か買うためにコンビニエンスストアへ行きました。」 (2語)
-I went to a convenience store (     ) (     ) some magazines.",to buy,,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：I went to a convenience store to buy some magazines.
+I went to a convenience store (     ) (     ) some magazines.",to buy,in order to buy|so as to buy,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：I went to a convenience store to buy some magazines.
 L4_grammar,fill,"「ジョンはギターの練習をするためにまっすぐ家に帰りました。」 (2語)
-John went straight home (     ) (     ) the guitar.",to practice,,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：John went straight home to practice the guitar.
+John went straight home (     ) (     ) the guitar.",to practice,in order to practice|so as to practice|to practise|in order to practise,,【解説】〈副詞用法の不定詞：動作の目的を表す場合〉 完成した文：John went straight home to practice the guitar.
 L4_grammar,fill,"「A：なぜあなたはそこへ行ったのですか。 B：いとこのケンに会うためです。」 (2語)
-A：Why did you go there? B： (     ) (     ) my cousin, Ken.",To see,To meet,,"【解説】〈副詞用法の不定詞：Why ...? の答えとして用いられる場合〉 完成した文：A：Why did you go there? B：To see my cousin, Ken."
+A：Why did you go there? B： (     ) (     ) my cousin, Ken.",To see,To meet|In order to see|In order to meet,,"【解説】〈副詞用法の不定詞：Why ...? の答えとして用いられる場合〉 完成した文：A：Why did you go there? B：To see my cousin, Ken."
 L4_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 I’ll go to London.
 （歴史を勉強するために）",I'll go to London to study history.,,,【解説】完成した文：I'll go to London to study history.
 L4_grammar,fill,"「A：なぜあなたは毎日，公園へ行くのですか。 B：散歩をするためです。」 (2語)
-A：Why do you go to the park every day? B： (     ) (     ) a walk.",To take,,,【解説】〈副詞用法の不定詞：Why ...? の答えとして用いられる場合〉 完成した文：A：Why do you go to the park every day? B：To take a walk.
+A：Why do you go to the park every day? B： (     ) (     ) a walk.",To take,In order to take|To have,,【解説】〈副詞用法の不定詞：Why ...? の答えとして用いられる場合〉 完成した文：A：Why do you go to the park every day? B：To take a walk.
 L4_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 They are saving money.
 （新しい家を建てるために）",They are saving money to build a new house.,They are saving money to build their new house.,,【解説】完成した文：They are saving money to build a new house.
@@ -429,19 +429,19 @@ Is there [ ＿＿＿ ] in the fridge?
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",anything cold to drink,,anything|cold|drink|to,【解説】完成した文：Is there anything cold to drink in the fridge?
 L5_grammar,fill,"「海で泳ぐことはとても楽しいです。」 (1語)
-(     ) in the sea is a lot of fun.",Swimming,,,【解説】〈主語や補語になる動名詞〉 完成した文：Swimming in the sea is a lot of fun.
+(     ) in the sea is a lot of fun.",Swimming,To swim,,【解説】〈主語や補語になる動名詞〉 完成した文：Swimming in the sea is a lot of fun.
 L5_grammar,fill,"「私の兄はマンガの本を読むのが好きです。」 (2語)
-My brother (     ) (     ) comic books.",likes reading,,,【解説】完成した文：My brother likes reading comic books.
+My brother (     ) (     ) comic books.",likes reading,enjoys reading|loves reading|likes to read|loves to read,,【解説】完成した文：My brother likes reading comic books.
 L5_grammar,fill,"「音楽を聞くことは私のお気に入りの気晴らしです。」 (1語)
-(     ) to music is my favorite pastime.",Listening,,,【解説】〈主語や補語になる動名詞〉 完成した文：Listening to music is my favorite pastime.
+(     ) to music is my favorite pastime.",Listening,To listen,,【解説】〈主語や補語になる動名詞〉 完成した文：Listening to music is my favorite pastime.
 L5_grammar,fill,"「何か食べたあとでこの薬を飲んでください。」 (2語)
-Take this medicine (     ) (     ) something.",after eating,,,【解説】完成した文：Take this medicine after eating something.
+Take this medicine (     ) (     ) something.",after eating,after having|after you eat,,【解説】完成した文：Take this medicine after eating something.
 L5_grammar,fill,"「彼の仕事は中学校で英語を教えることです。」 (1語)
-His job is (     ) English at junior high school.",teaching,,,【解説】〈主語や補語になる動名詞〉 完成した文：His job is teaching English at junior high school.
+His job is (     ) English at junior high school.",teaching,to teach,,【解説】〈主語や補語になる動名詞〉 完成した文：His job is teaching English at junior high school.
 L5_grammar,fill,"「私の娘は毎日，自転車に乗る練習をします。」 (2語)
-My daughter (     ) (     ) a bike every day.",practices riding,,,【解説】完成した文：My daughter practices riding a bike every day.
+My daughter (     ) (     ) a bike every day.",practices riding,practices cycling|practises riding|practises cycling|practices biking,,【解説】完成した文：My daughter practices riding a bike every day.
 L5_grammar,fill,"「私の好きなことの 1 つはオンラインで動画を見ることです。」 (1語)
-One of my favorite things is (     ) videos online.",watching,,,【解説】〈主語や補語になる動名詞〉 完成した文：One of my favorite things is watching videos online.
+One of my favorite things is (     ) videos online.",watching,to watch,,【解説】〈主語や補語になる動名詞〉 完成した文：One of my favorite things is watching videos online.
 L5_grammar,fill,"「私たちは一緒にハイキングに行って楽しみました。」 (1語)
 We enjoyed (     ) hiking together.",going,,,【解説】〈動詞や前置詞の目的語になる動名詞〉 完成した文：We enjoyed going hiking together.
 L5_grammar,fill,"【全文入力】例にならって、「～の仕事は…です」という意味を表す文を書きなさい。
@@ -453,11 +453,11 @@ L5_grammar,fill,"【全文入力】例にならって、「～の仕事は…で
 ( My brother / write programs for computers )
 （例）( John / build houses ) → John's job is building houses.",My brother's job is writing programs for computers.,,,【解説】完成した文：My brother's job is writing programs for computers.
 L5_grammar,fill,"「ミカは部屋を掃除し始めました。」 (1語)
-Mika started (     ) her room.",cleaning,,,【解説】〈動詞や前置詞の目的語になる動名詞〉 完成した文：Mika started cleaning her room.
+Mika started (     ) her room.",cleaning,to clean,,【解説】〈動詞や前置詞の目的語になる動名詞〉 完成した文：Mika started cleaning her room.
 L5_grammar,fill,"「リサはピアノを弾くのをやめると雑誌を手に取りました。」 (1語)
 Lisa stopped (     ) the piano and picked up a magazine.",playing,,,【解説】〈動詞や前置詞の目的語になる動名詞〉 完成した文：Lisa stopped playing the piano and picked up a magazine.
 L5_grammar,fill,"「マイクはスマートフォンを持たずに家を出ました。」 (1語)
-Mike left home without (     ) his smartphone with him.",taking,,,【解説】〈動詞や前置詞の目的語になる動名詞〉 完成した文：Mike left home without taking his smartphone with him.
+Mike left home without (     ) his smartphone with him.",taking,bringing|carrying,,【解説】〈動詞や前置詞の目的語になる動名詞〉 完成した文：Mike left home without taking his smartphone with him.
 L5_grammar,fill,"【全文入力】例にならって、動名詞を用いて「…し始めた」または「…し終えた」という意味を表す文を書きなさい。
 ( I / finish / read his new book )
 （例）( He / begin / play the guitar ) → He began playing the guitar.",I finished reading his new book.,,,【解説】完成した文：I finished reading his new book.
@@ -471,12 +471,12 @@ L5_grammar,choice,"「あなたはなぜ日本で勉強することに決めた�
 Why did you decide ( ) in Japan?
 空所に入る語句を選びなさい。",to study,,studied|studying|to study,【解説】〈不定詞と動名詞〉 完成した文：Why did you decide to study in Japan?
 L5_grammar,fill,"「私は今年の夏，沖縄へ行きたいと思っています。」 (3語)
-I (     ) (     ) (     ) to Okinawa this summer.",want to go,hope to go,,【解説】完成した文：I want to go to Okinawa this summer.
+I (     ) (     ) (     ) to Okinawa this summer.",want to go,hope to go|would like to go|wish to go|plan to go|want to visit|hope to visit,,【解説】完成した文：I want to go to Okinawa this summer.
 L5_grammar,choice,"「ミキはいつコーヒーを飲むのをやめたのですか。」
 When did Miki give up ( ) coffee?
 空所に入る語句を選びなさい。",drinking,,drink|drinking|to drink,【解説】〈不定詞と動名詞〉 完成した文：When did Miki give up drinking coffee?
 L5_grammar,fill,"「父は車を売って，新しい自転車を買うことに決めました。」 (3語)
-My father (     ) (     ) (     ) his car and buy a new bike.",decided to sell,,,【解説】完成した文：My father decided to sell his car and buy a new bike.
+My father (     ) (     ) (     ) his car and buy a new bike.",decided to sell,chose to sell,,【解説】完成した文：My father decided to sell his car and buy a new bike.
 L5_grammar,choice,"「子供の時にその湖へ行ったことを覚えていますか。」
 Do you remember ( ) to the lake when you were a child?
 空所に入る語句を選びなさい。",going,,going|to go|went,【解説】〈不定詞と動名詞〉 完成した文：Do you remember going to the lake when you were a child?
@@ -519,13 +519,13 @@ Mike sent an e-mail to her.
 L5_grammar,fill,"「来週スケートに行くのはどうですか。」 (2語)
 How (     ) (     ) skating next week?",about going,,,【解説】〈動名詞を用いた慣用表現〉 完成した文：How about going skating next week?
 L5_grammar,fill,"「しょう油を回していただけませんか。」 (1語)
-Would you mind (     ) me the soy sauce?",passing,,,【解説】〈動名詞を用いた慣用表現〉 完成した文：Would you mind passing me the soy sauce?
+Would you mind (     ) me the soy sauce?",passing,handing,,【解説】〈動名詞を用いた慣用表現〉 完成した文：Would you mind passing me the soy sauce?
 L6_grammar,fill,"「英語は世界のほとんどの地域で学ばれています。」 (2語)
-English (     ) (     ) in most parts of the world.",is learned,is learnt,,【解説】完成した文：English is learned in most parts of the world.
+English (     ) (     ) in most parts of the world.",is learned,is learnt|is studied,,【解説】完成した文：English is learned in most parts of the world.
 L6_grammar,fill,"「その曲はブラスバンドによって演奏されました。」 (2語)
 The song (     ) played (     ) a brass band.",was by,,,【解説】完成した文：The song was played by a brass band.
 L6_grammar,fill,"「彼女の歌はたくさんのファンに愛されています。」 (3語)
-Her songs (     ) (     ) (     ) many fans.",are loved by,,,【解説】完成した文：Her songs are loved by many fans.
+Her songs (     ) (     ) (     ) many fans.",are loved by,are liked by|are admired by|are adored by,,【解説】完成した文：Her songs are loved by many fans.
 L6_grammar,fill,"「この車は昨日，ホワイトさんによって使われませんでした。」 (3語)
 This car (     ) (     ) (     ) by Ms. White yesterday.",was not used,,,【解説】完成した文：This car was not used by Ms. White yesterday.
 L6_grammar,fill,"「それらの花はメアリーによって切られたのですか。」 (3語)
@@ -560,11 +560,11 @@ The castle can (     ) (     ) from here.",be seen,,,【解説】〈受動態の
 L6_grammar,fill,"「A：この教会はいつ建てられたのですか。 B：約 100 年前です。」 (2語)
 A： (     ) was this church (     )? B：It was built about one hundred years ago.",When built,,,【解説】〈疑問詞を含む受動態の疑問文〉 完成した文：A：When was this church built? B：It was built about one hundred years ago.
 L6_grammar,fill,"「チーズは牛乳で作られています。」 (2語)
-Cheese is (     ) (     ) milk.",made from,,,【解説】完成した文：Cheese is made from milk.
+Cheese is (     ) (     ) milk.",made from,made of|made with|produced from|made using,,【解説】完成した文：Cheese is made from milk.
 L6_grammar,fill,"「この話は映画になりました。」 (2語)
-This story was (     ) (     ) a movie.",made into,,,【解説】完成した文：This story was made into a movie.
+This story was (     ) (     ) a movie.",made into,turned into|adapted into|changed into,,【解説】完成した文：This story was made into a movie.
 L6_grammar,fill,"「彼女は自分の仕事にうんざりしています。」 (2語)
-She (     ) (     ) of her job.",is tired,,,【解説】完成した文：She is tired of her job.
+She (     ) (     ) of her job.",is tired,is sick|is weary,,【解説】完成した文：She is tired of her job.
 L6_grammar,fill,"(1語)
 A： (     ) was stolen from his bag? B：His camera was.",What,,,【解説】完成した文：A：What was stolen from his bag? B：His camera was.
 L6_grammar,choice,"「その袋はオレンジでいっぱいです。」
@@ -589,7 +589,7 @@ This song is [ ＿＿＿ ] all over the world.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",known to children,,children|known|to,【解説】完成した文：This song is known to children all over the world.
 L6_grammar,fill,"「私たちはここの食べ物に満足しました。」 (1語)
-We were pleased (     ) the food here.",with,,,【解説】〈受動態を用いた感情を表す表現〉 完成した文：We were pleased with the food here.
+We were pleased (     ) the food here.",with,about,,【解説】〈受動態を用いた感情を表す表現〉 完成した文：We were pleased with the food here.
 L6_grammar,fill,"「彼は日本の人々や文化に興味を持っています。」 (1語)
 He is (     ) in Japanese people and Japanese culture.",interested,,,【解説】〈受動態を用いた感情を表す表現〉 完成した文：He is interested in Japanese people and Japanese culture.
 L6_grammar,sort,"「彼の部屋は本と雑誌でいっぱいでした。」
@@ -598,10 +598,10 @@ His room [ ＿＿＿ ] books and magazines.
 なお、文頭に来る語も小文字で表記してある。",was filled with,,filled|was|with,【解説】完成した文：His room was filled with books and magazines.
 L6_grammar,fill,"次の文と同じ意味になるようにしなさい。（3語）
 Mari named the cat Mimi.
-➔ The cat (     ) (     ) (     ) by Mari.",was named Mimi,,,【解説】完成した文：The cat was named Mimi by Mari.
+➔ The cat (     ) (     ) (     ) by Mari.",was named Mimi,was called Mimi,,【解説】完成した文：The cat was named Mimi by Mari.
 L6_grammar,fill,"次の文と同じ意味になるようにしなさい。（3語）
 They elected Saki captain of the volleyball team.
-➔ Saki (     ) (     ) (     ) of the volleyball team.",was elected captain,,,【解説】完成した文：Saki was elected captain of the volleyball team.
+➔ Saki (     ) (     ) (     ) of the volleyball team.",was elected captain,was chosen captain|was made captain|was named captain|was picked captain,,【解説】完成した文：Saki was elected captain of the volleyball team.
 L6_grammar,fill,"次の文と同じ意味になるようにしなさい。（2語）
 Paul gave me this ticket.
 ➔ This ticket was (     ) (     ) me by Paul.",given to,,,【解説】〈〈S ＋ V ＋ O ＋ O〉 完成した文：This ticket was given to me by Paul.
@@ -632,13 +632,13 @@ We [ ＿＿＿ ] by Mr. Yamaguchi.
 なお、文頭に来る語も小文字で表記してある。",are taught science,,are|science|taught,【解説】完成した文：We are taught science by Mr. Yamaguchi.
 L6_grammar,fill,"次の文と同じ意味になるようにしなさい。（2語）
 Ann cooked him this special meal.
-➔ This special meal was (     ) (     ) him by Ann.",cooked for,,,【解説】〈〈S ＋ V ＋ O ＋ O〉 完成した文：This special meal was cooked for him by Ann.
+➔ This special meal was (     ) (     ) him by Ann.",cooked for,prepared for|made for,,【解説】〈〈S ＋ V ＋ O ＋ O〉 完成した文：This special meal was cooked for him by Ann.
 L6_grammar,fill,"「彼女は友だちにアッコ（Akko）と呼ばれています。」 (2語)
-She is (     ) (     ) by her friends.",called Akko,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：She is called Akko by her friends.
+She is (     ) (     ) by her friends.",called Akko,known as Akko|named Akko,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：She is called Akko by her friends.
 L6_grammar,fill,"「店はいつも店員によってきれいに保たれています。」 (2語)
-The store is always (     ) (     ) by the clerks.",kept clean,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：The store is always kept clean by the clerks.
+The store is always (     ) (     ) by the clerks.",kept clean,kept tidy|kept neat|kept spotless,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：The store is always kept clean by the clerks.
 L6_grammar,fill,"「ケンはそのチームのキャプテンに選ばれました。」 (2語)
-Ken was (     ) (     ) of the team.",elected captain,,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：Ken was elected captain of the team.
+Ken was (     ) (     ) of the team.",elected captain,chosen captain|made captain|named captain|picked captain,,【解説】〈〈S ＋ V ＋ O ＋ C〉 完成した文：Ken was elected captain of the team.
 L7_grammar,fill,"「彼らはちょうど駅に着いたところです。」 (2語)
 They (     ) just (     ) at the station.",have arrived,,,【解説】完成した文：They have just arrived at the station.
 L7_grammar,fill,"「私たちはもう教室を掃除してしまいました。」 (3語)
@@ -647,25 +647,25 @@ L7_grammar,choice,"「私たちはちょうどパンを焼いたところです�
 We ( ) just baked bread.
 空所に入る語句を選びなさい。",have,,have|were,【解説】〈現在完了の形〉 完成した文：We have just baked bread.
 L7_grammar,fill,"「ケンはまだポールに電話をかけていません。」 (3語)
-Ken (     ) (     ) Paul (     ).",hasn't called yet,,,【解説】完成した文：Ken hasn't called Paul yet.
+Ken (     ) (     ) Paul (     ).",hasn't called yet,hasn't phoned yet|hasn't contacted yet,,【解説】完成した文：Ken hasn't called Paul yet.
 L7_grammar,choice,"「ジョンは腕時計をなくしてしまいました。」
 John has ( ) his watch.
 空所に入る語句を選びなさい。",lost,,loses|lost,【解説】〈現在完了の形〉 完成した文：John has lost his watch.
 L7_grammar,fill,"「あなたはもうこの雑誌を読んでしまいましたか。」 (3語)
-(     ) you (     ) this magazine (     )?",Have read yet,,,【解説】完成した文：Have you read this magazine yet?
+(     ) you (     ) this magazine (     )?",Have read yet,Have finished yet,,【解説】完成した文：Have you read this magazine yet?
 L7_grammar,fill,"「私はちょうど作文を書いたところです。」 (2語)
-I (     ) just (     ) my essay.",have written,,,【解説】〈‘完了・結果’を表す現在完了〉 完成した文：I have just written my essay.
+I (     ) just (     ) my essay.",have written,have finished|have completed,,【解説】〈‘完了・結果’を表す現在完了〉 完成した文：I have just written my essay.
 L7_grammar,fill,"「私はまだ新聞を読んでいません。」 (1語)
 I (     ) read the newspaper yet.",haven't,,,【解説】〈現在完了の否定文・疑問文〉 完成した文：I haven't read the newspaper yet.
 L7_grammar,fill,"【全文入力】次の文を指示にしたがって書き換え、全文を入力しなさい：
 Lisa has cut the cake.
 （yet を使って否定文に）",Lisa hasn't cut the cake yet.,,,【解説】完成した文：Lisa hasn't cut the cake yet.
 L7_grammar,fill,"「A：あなたはもう切符を買いましたか。 B：はい，買いました。」 (2語)
-A： (     ) you (     ) a ticket yet? B：Yes, I have.",Have bought,,,"【解説】〈現在完了の否定文・疑問文〉 完成した文：A：Have you bought a ticket yet? B：Yes, I have."
+A： (     ) you (     ) a ticket yet? B：Yes, I have.",Have bought,Have purchased,,"【解説】〈現在完了の否定文・疑問文〉 完成した文：A：Have you bought a ticket yet? B：Yes, I have."
 L7_grammar,fill,"「A：あなたたちはもうあの新しいレストランで食事しましたか。 B：いいえ，まだです。」 (2語)
-A： (     ) you (     ) at that new restaurant yet? B：No, not yet.",Have eaten,,,"【解説】〈現在完了の否定文・疑問文〉 完成した文：A：Have you eaten at that new restaurant yet? B：No, not yet."
+A： (     ) you (     ) at that new restaurant yet? B：No, not yet.",Have eaten,Have had|Have dined,,"【解説】〈現在完了の否定文・疑問文〉 完成した文：A：Have you eaten at that new restaurant yet? B：No, not yet."
 L7_grammar,fill,"「私の両親は数回，パリを訪れたことがあります。」 (2語)
-My parents (     ) (     ) Paris several times.",have visited,,,【解説】完成した文：My parents have visited Paris several times.
+My parents (     ) (     ) Paris several times.",have visited,have been to,,【解説】完成した文：My parents have visited Paris several times.
 L7_grammar,choice,"「私は昨日，カレーライスを食べました。」
 I ( ) curry and rice yesterday.
 空所に入る語句を選びなさい。",had,,had|have had,【解説】〈‘経験’を表す現在完了〉 完成した文：I had curry and rice yesterday.
@@ -675,7 +675,7 @@ I ( ) his father before.
 L7_grammar,fill,"「私はその本を２回読んだことがあります。」 (2語)
 I (     ) (     ) the book twice.",have read,,,【解説】完成した文：I have read the book twice.
 L7_grammar,fill,"「私は以前，その歌手と話したことがあります。」 (2語)
-I (     ) (     ) with the singer before.",have talked,have spoken,,【解説】完成した文：I have talked with the singer before.
+I (     ) (     ) with the singer before.",have talked,have spoken|have chatted,,【解説】完成した文：I have talked with the singer before.
 L7_grammar,choice,"「マイクは何回も京都を訪れたことがあります。」
 Mike ( ) Kyoto many times.
 空所に入る語句を選びなさい。",has visited,,has visited|visited,【解説】〈‘経験’を表す現在完了〉 完成した文：Mike has visited Kyoto many times.
@@ -683,7 +683,7 @@ L7_grammar,choice,"「私の兄は 5 回富士山に登ったことがありま�
 My brother ( ) Mt. Fuji five times.
 空所に入る語句を選びなさい。",has climbed,,climbed|has climbed,【解説】〈‘経験’を表す現在完了〉 完成した文：My brother has climbed Mt. Fuji five times.
 L7_grammar,fill,"「タケシは一度も英語でメールを書いたことがありません。」 (3語)
-Takeshi (     ) (     ) (     ) an e-mail in English.",has never written,,,【解説】完成した文：Takeshi has never written an e-mail in English.
+Takeshi (     ) (     ) (     ) an e-mail in English.",has never written,has never sent,,【解説】完成した文：Takeshi has never written an e-mail in English.
 L7_grammar,fill,"「私は一度もバイオリンを弾いたことがありません。」 (2語)
 I (     ) (     ) played the violin.",have never,,,【解説】〈‘経験’を表す現在完了の否定文〉 完成した文：I have never played the violin.
 L7_grammar,fill,"「A：あなたはどのくらいその博物館を訪れたことがありますか。 B：3 回あります。」 (3語)
@@ -691,9 +691,9 @@ A：How (     ) have you (     ) the museum? B：I have (     ) it three times."
 L7_grammar,fill,"「A：彼は今年，何回学校を欠席したことがありますか。 B：1 回だけです。」 (2語)
 A：How (     ) (     ) has he been absent from school this year? B：Only once.",many times,,,【解説】〈‘経験’を表す現在完了の疑問文〉 完成した文：A：How many times has he been absent from school this year? B：Only once.
 L7_grammar,fill,"「彼は20 年間ずっとこの店で働いています。」 (3語)
-He (     ) (     ) at this shop (     ) twenty years.",has worked for,,,【解説】完成した文：He has worked at this shop for twenty years.
+He (     ) (     ) at this shop (     ) twenty years.",has worked for,has been working for,,【解説】完成した文：He has worked at this shop for twenty years.
 L7_grammar,fill,"「彼らは１か月間ずっと東京に滞在しています。」 (3語)
-They (     ) (     ) in Tokyo (     ) a month.",have stayed for,have been for,,【解説】完成した文：They have stayed in Tokyo for a month.
+They (     ) (     ) in Tokyo (     ) a month.",have stayed for,have been for|have been staying for,,【解説】完成した文：They have stayed in Tokyo for a month.
 L7_grammar,fill,"「マイクは昨日の朝からずっと忙しいのですか。」 (3語)
 (     ) Mike (     ) busy (     ) yesterday morning?",Has been since,,,【解説】完成した文：Has Mike been busy since yesterday morning?
 L7_grammar,fill,"「彼女は 6 歳からずっとその話を信じています。」 (3語)
@@ -707,7 +707,7 @@ I (     ) (     ) Mike for a long time.",haven't seen,haven't met,,【解説】�
 L7_grammar,fill,"「数か月間ずっと雨が降っていません。」 (2語)
 It (     ) (     ) for a few months.",hasn't rained,,,【解説】〈‘継続’を表す現在完了の否定文・疑問文〉 完成した文：It hasn't rained for a few months.
 L7_grammar,fill,"「あなたのお兄さんは昨年の春からずっと名古屋に住んでいるのですか。」 (2語)
-(     ) your brother (     ) in Nagoya since last spring?",Has lived,,,【解説】〈‘継続’を表す現在完了の否定文・疑問文〉 完成した文：Has your brother lived in Nagoya since last spring?
+(     ) your brother (     ) in Nagoya since last spring?",Has lived,Has stayed|Has been living,,【解説】〈‘継続’を表す現在完了の否定文・疑問文〉 完成した文：Has your brother lived in Nagoya since last spring?
 L7_grammar,fill,"「A：あなたはどのくらいの間日本で英語を教えているのですか。 B：10 年間です。」 (3語)
 A： (     ) (     ) (     ) you taught English in Japan? B：For ten years.",How long have,,,【解説】〈‘継続’の期間をたずねる疑問文〉 完成した文：A：How long have you taught English in Japan? B：For ten years.
 L7_grammar,fill,"「A：メアリーはどのくらい日本語を勉強しているのですか。 B：小学校からです。」 (3語)
@@ -718,16 +718,16 @@ L7_grammar,choice,"「子供たちは朝からずっとテレビを見ていま�
 The children ( ) TV since this morning.
 空所に入る語句を選びなさい。",have been watching,,are watching|have been watching|watched,【解説】〈現在完了進行形〉 完成した文：The children have been watching TV since this morning.
 L7_grammar,fill,"「私はこのコンピューターを 5 年間ずっと使い続けています。」 (3語)
-I (     ) (     ) (     ) this computer for five years.",have been using,,,【解説】完成した文：I have been using this computer for five years.
+I (     ) (     ) (     ) this computer for five years.",have been using,have used|have kept using,,【解説】完成した文：I have been using this computer for five years.
 L7_grammar,choice,"「姉は１時間ずっと電話で話をしています。」
 My sister ( ) on the phone for an hour.
 空所に入る語句を選びなさい。",has been talking,,is talking|has been talking|talked,【解説】〈現在完了進行形〉 完成した文：My sister has been talking on the phone for an hour.
 L7_grammar,fill,"「私たちは 30 分くらいずっとここに立っています。」 (3語)
-We (     ) (     ) (     ) here for about 30 minutes.",have been standing,,,【解説】完成した文：We have been standing here for about 30 minutes.
+We (     ) (     ) (     ) here for about 30 minutes.",have been standing,have stood,,【解説】完成した文：We have been standing here for about 30 minutes.
 L7_grammar,fill,"「彼女は朝からずっと人形を作り続けています。」 (3語)
-She (     ) (     ) (     ) a doll since this morning.",has been making,,,【解説】完成した文：She has been making a doll since this morning.
+She (     ) (     ) (     ) a doll since this morning.",has been making,has made,,【解説】完成した文：She has been making a doll since this morning.
 L7_grammar,fill,"「私の兄は新しい車を買うために長い間ずっとお金をためています。」 (3語)
-My brother (     ) (     ) (     ) money for a long time to buy a new car.",has been saving,,,【解説】完成した文：My brother has been saving money for a long time to buy a new car.
+My brother (     ) (     ) (     ) money for a long time to buy a new car.",has been saving,has saved,,【解説】完成した文：My brother has been saving money for a long time to buy a new car.
 L7_grammar,fill,"「マイクと私は長い間ずっと友だちです。」 (2語)
 Mike and I (     ) (     ) friends for a long time.",have been,,,【解説】〈現在完了進行形〉 完成した文：Mike and I have been friends for a long time.
 L7_grammar,fill,"「私は 2 時間ずっとこのテレビゲームをしています。」 (2語)
@@ -759,11 +759,11 @@ Mr. Smith wrote a book about (     ) Japan.",×,,,【解説】完成した文：
 L8_grammar,fill,"(1語)
 I drank a bottle of (     ) water.",×,,,【解説】完成した文：I drank a bottle of × water.
 L8_grammar,fill,"(1語)
-Mary is a member of (     ) volleyball team.",a,,,【解説】完成した文：Mary is a member of a volleyball team.
+Mary is a member of (     ) volleyball team.",a,the,,【解説】完成した文：Mary is a member of a volleyball team.
 L8_grammar,fill,"(1語)
-There is (     ) snow on the mountains even in summer.",×,,,【解説】完成した文：There is × snow on the mountains even in summer.
+There is (     ) snow on the mountains even in summer.",×,some|little|a little,,【解説】完成した文：There is × snow on the mountains even in summer.
 L8_grammar,fill,"(1語)
-(     ) tiger is a dangerous animal.",A,,,【解説】完成した文：A tiger is a dangerous animal.
+(     ) tiger is a dangerous animal.",A,The,,【解説】完成した文：A tiger is a dangerous animal.
 L8_grammar,sort,"「リサは昼食のあとに紅茶を 2 杯飲みました。」
 Lisa had [ ＿＿＿ ] after lunch.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -782,7 +782,7 @@ L8_grammar,choice,"「私は辞書を買いましたが，それをバスに忘�
 I bought a dictionary, but I left ( ) on the bus.
 空所に入る語句を選びなさい。",it,,it|one,"【解説】〈不定代名詞 one〉 完成した文：I bought a dictionary, but I left it on the bus."
 L8_grammar,fill,"「このドレスは小さすぎるので，ほかのものを探しています。」 (1語)
-This dress is too small, so I'm looking for (     ).",another,,,"【解説】完成した文：This dress is too small, so I'm looking for another."
+This dress is too small, so I'm looking for (     ).",another,something else,,"【解説】完成した文：This dress is too small, so I'm looking for another."
 L8_grammar,choice,"「ユキヒョウはとても美しい動物です。あなたはユキヒョウを見たことがありますか。」
 Snow leopards are very beautiful animals. Have you ever seen ( )?
 空所に入る語句を選びなさい。",one,,it|one,【解説】〈不定代名詞 one〉 完成した文：Snow leopards are very beautiful animals. Have you ever seen one?
@@ -800,7 +800,7 @@ L8_grammar,choice,"「このリンゴはいたんでいます。別のものを�
 This apple is bad. May I have ( )?
 空所に入る語句を選びなさい。",another,,another|other,【解説】〈不定代名詞 other と another〉 完成した文：This apple is bad. May I have another?
 L8_grammar,fill,"(1語)
-A：I'm thirsty, Mom. B：I've just made some orange juice. Do you want (     )?",some,,,"【解説】完成した文：A：I'm thirsty, Mom. B：I've just made some orange juice. Do you want some?"
+A：I'm thirsty, Mom. B：I've just made some orange juice. Do you want (     )?",some,any,,"【解説】完成した文：A：I'm thirsty, Mom. B：I've just made some orange juice. Do you want some?"
 L8_grammar,fill,"(2語)
 A：Why do you need two keys? B：Because one is for me and (     ) (     ) is for my brother.",the other,,,【解説】完成した文：A：Why do you need two keys? B：Because one is for me and the other is for my brother.
 L8_grammar,fill,"(1語)
@@ -843,7 +843,7 @@ L8_grammar,sort,"「食事そのものはおいしいのですが，値段が高
 L8_grammar,fill,"「私たちはホテルでくつろぎました。」 (1語)
 We made (     ) at home at the hotel.",ourselves,,,【解説】〈再帰代名詞を用いた慣用表現〉 完成した文：We made ourselves at home at the hotel.
 L8_grammar,fill,"「私自身，ピアノを弾くのが大好きです。」 (1語)
-I (     ) love to play the piano.",myself,,,【解説】〈再帰代名詞：強調用法〉 完成した文：I myself love to play the piano.
+I (     ) love to play the piano.",myself,personally,,【解説】〈再帰代名詞：強調用法〉 完成した文：I myself love to play the piano.
 L8_grammar,fill,"「彼らは自分たちでその車を修理しました。」 (1語)
 They repaired the car (     ).",themselves,,,【解説】〈再帰代名詞：強調用法〉 完成した文：They repaired the car themselves.
 L8_grammar,fill,"「私たちはその映画そのものを楽しみにしています。」 (1語)
@@ -857,7 +857,7 @@ My aunt and uncle live in a very (     ) house.",old,,,【解説】〈形容詞�
 L9_grammar,fill,"「トムは箱の中のクッキーを全部食べました。」 (3語)
 Tom ate all the cookies (     ) (     ) (     ).",in the box,,,【解説】完成した文：Tom ate all the cookies in the box.
 L9_grammar,fill,"「窓のそばにいる男性はブラウン先生です。」 (3語)
-The man (     ) (     ) (     ) is Mr. Brown.",by the window,near the window,,【解説】完成した文：The man by the window is Mr. Brown.
+The man (     ) (     ) (     ) is Mr. Brown.",by the window,near the window|beside the window|next to the window|standing by the window|standing near the window,,【解説】完成した文：The man by the window is Mr. Brown.
 L9_grammar,fill,"「私たちは昨晩，公園で何か白いものを見ました。」 (2語)
 We saw (     ) (     ) in the park last night.",something white,,,【解説】〈形容詞による修飾：前置修飾と後置修飾〉 完成した文：We saw something white in the park last night.
 L9_grammar,fill,"「彼にはイタリア語とスペイン語を話す能力があります。」 (2語)
@@ -883,7 +883,7 @@ Do you have anything (     ) (     ) today?",to do,,,【解説】〈不定詞に
 L9_grammar,fill,"「私は何か冷たい飲み物が欲しいです。」 (3語)
 I want something (     ) (     ) (     ).",cold to drink,,,【解説】〈不定詞による修飾：後置修飾〉 完成した文：I want something cold to drink.
 L9_grammar,fill,"「その時，彼には助けてくれる人がいませんでした。」 (2語)
-He had no one (     ) (     ) him then.",to help,,,【解説】〈不定詞による修飾：後置修飾〉 完成した文：He had no one to help him then.
+He had no one (     ) (     ) him then.",to help,to assist,,【解説】〈不定詞による修飾：後置修飾〉 完成した文：He had no one to help him then.
 L9_grammar,fill,"「彼女はその山に登った最初の女性でした。」 (2語)
 She was the first woman (     ) (     ) the mountain.",to climb,,,【解説】〈不定詞による修飾：後置修飾〉 完成した文：She was the first woman to climb the mountain.
 L9_grammar,sort,"「昨日，私が犬を散歩に連れて行った時，何も変わったことは起こりませんでした。」
@@ -934,56 +934,56 @@ L10_grammar,choice,"「私たちに英語を教えている先生はカナダ出
 The teacher ( ) teaches us English is from Canada.
 空所に入る語句を選びなさい。",that,,he|that|which,【解説】完成した文：The teacher that teaches us English is from Canada.
 L10_grammar,fill,"「ジュリアと話をしている男の子は私の兄です。」 (1語)
-The boy (     ) is talking with Julia is my brother.",who,,,【解説】〈主格の関係代名詞：who と which〉 完成した文：The boy who is talking with Julia is my brother.
+The boy (     ) is talking with Julia is my brother.",who,that,,【解説】〈主格の関係代名詞：who と which〉 完成した文：The boy who is talking with Julia is my brother.
 L10_grammar,fill,"「バス停で立っている女性はブラウン先生です。」 (2語)
 The lady (     ) (     ) standing at the bus stop is Ms. Brown.",who is,that is,,【解説】完成した文：The lady who is standing at the bus stop is Ms. Brown.
 L10_grammar,fill,"「あなたはビーチへ通じる道を知っていますか。」 (1語)
-Do you know the road (     ) goes to the beach?",which,,,【解説】〈主格の関係代名詞：who と which〉 完成した文：Do you know the road which goes to the beach?
+Do you know the road (     ) goes to the beach?",which,that,,【解説】〈主格の関係代名詞：who と which〉 完成した文：Do you know the road which goes to the beach?
 L10_grammar,fill,"「私には自分自身の車を持っているいとこがいます。」 (1語)
-I have a cousin (     ) has his own car.",who,,,【解説】〈主格の関係代名詞：who と which〉 完成した文：I have a cousin who has his own car.
+I have a cousin (     ) has his own car.",who,that,,【解説】〈主格の関係代名詞：who と which〉 完成した文：I have a cousin who has his own car.
 L10_grammar,fill,"「彼らにはロンドンで勉強している娘がいます。」 (2語)
 They have a daughter (     ) (     ) in London.",who studies,that studies,,【解説】完成した文：They have a daughter who studies in London.
 L10_grammar,fill,"「トムと一緒に走っている犬は私の犬です。」 (1語)
-The dog (     ) is running with Tom is mine.",which,,,【解説】〈主格の関係代名詞：who と which〉 完成した文：The dog which is running with Tom is mine.
+The dog (     ) is running with Tom is mine.",which,that,,【解説】〈主格の関係代名詞：who と which〉 完成した文：The dog which is running with Tom is mine.
 L10_grammar,fill,"「ここで売られている製品のほとんどは日本製です。」 (2語)
 Most of the products (     ) (     ) sold here are made in Japan.",which are,that are,,【解説】完成した文：Most of the products which are sold here are made in Japan.
 L10_grammar,fill,"「このビルを建てた人を知っていますか。」 (2語)
 Do you know the man (     ) (     ) this building?",who built,that built,,【解説】完成した文：Do you know the man who built this building?
 L10_grammar,fill,"「あの花屋で働いている女性はとても親切です。」 (1語)
-The woman (     ) works at that flower shop is very friendly.",who,,,【解説】〈主格の関係代名詞：who と which〉 完成した文：The woman who works at that flower shop is very friendly.
+The woman (     ) works at that flower shop is very friendly.",who,that,,【解説】〈主格の関係代名詞：who と which〉 完成した文：The woman who works at that flower shop is very friendly.
 L10_grammar,fill,"(1語)
-Mike is the boy (     ) lives next door.",who,,,【解説】完成した文：Mike is the boy who lives next door.
+Mike is the boy (     ) lives next door.",who,that,,【解説】完成した文：Mike is the boy who lives next door.
 L10_grammar,fill,"(1語)
-Do you know the boys (     ) are playing tennis over there?",who,,,【解説】完成した文：Do you know the boys who are playing tennis over there?
+Do you know the boys (     ) are playing tennis over there?",who,that,,【解説】完成した文：Do you know the boys who are playing tennis over there?
 L10_grammar,fill,"(1語)
-The boy (     ) is playing tennis with my brother is Mike.",who,,,【解説】完成した文：The boy who is playing tennis with my brother is Mike.
+The boy (     ) is playing tennis with my brother is Mike.",who,that,,【解説】完成した文：The boy who is playing tennis with my brother is Mike.
 L10_grammar,fill,"(1語)
-We usually play shogi in the community center (     ) is close to our school.",which,,,【解説】完成した文：We usually play shogi in the community center which is close to our school.
+We usually play shogi in the community center (     ) is close to our school.",which,that,,【解説】完成した文：We usually play shogi in the community center which is close to our school.
 L10_grammar,fill,"(1語)
-A dictionary is a book (     ) explains the meaning of words.",which,,,【解説】完成した文：A dictionary is a book which explains the meaning of words.
+A dictionary is a book (     ) explains the meaning of words.",which,that,,【解説】完成した文：A dictionary is a book which explains the meaning of words.
 L10_grammar,fill,"(1語)
-The dog (     ) is chasing after a ball is Jack.",which,,,【解説】完成した文：The dog which is chasing after a ball is Jack.
+The dog (     ) is chasing after a ball is Jack.",which,that,,【解説】完成した文：The dog which is chasing after a ball is Jack.
 L10_grammar,fill,"(1語)
-I need more information (     ) will help me with my report.",which,,,【解説】完成した文：I need more information which will help me with my report.
+I need more information (     ) will help me with my report.",which,that,,【解説】完成した文：I need more information which will help me with my report.
 L10_grammar,fill,"(1語)
-This is the book (     ) is famous for its beautiful cover.",which,,,【解説】完成した文：This is the book which is famous for its beautiful cover.
+This is the book (     ) is famous for its beautiful cover.",which,that,,【解説】完成した文：This is the book which is famous for its beautiful cover.
 L10_grammar,sort,"「ナンシーが焼いたアップルパイはおいしかったです。」
 The apple pie [ ＿＿＿ ] was delicious.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",which Nancy baked,,baked|Nancy|which,【解説】完成した文：The apple pie which Nancy baked was delicious.
 L10_grammar,fill,"次の2文を1文にまとめなさい。（2語）
 The woman looked angry. I saw her at the shop.
-➔ The woman (     ) I (     ) at the shop looked angry.",that saw,,,【解説】〈目的格の関係代名詞〉 完成した文：The woman that I saw at the shop looked angry.
+➔ The woman (     ) I (     ) at the shop looked angry.",that saw,whom saw|who saw,,【解説】〈目的格の関係代名詞〉 完成した文：The woman that I saw at the shop looked angry.
 L10_grammar,sort,"「彼は私が会いたいと思っている俳優です。」
 He is the actor [ ＿＿＿ ] to meet.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",that I want,,I|that|want,【解説】完成した文：He is the actor that I want to meet.
 L10_grammar,fill,"次の2文を1文にまとめなさい。（3語）
 This is the book. I read it last night.
-➔ This is the book (     ) (     ) (     ) last night.",that I read,,,【解説】〈目的格の関係代名詞〉 完成した文：This is the book that I read last night.
+➔ This is the book (     ) (     ) (     ) last night.",that I read,which I read,,【解説】〈目的格の関係代名詞〉 完成した文：This is the book that I read last night.
 L10_grammar,fill,"次の2文を1文にまとめなさい。（3語）
 These are the photos. Paul took them yesterday.
-➔ These are the photos (     ) (     ) (     ) yesterday.",that Paul took,,,【解説】〈目的格の関係代名詞〉 完成した文：These are the photos that Paul took yesterday.
+➔ These are the photos (     ) (     ) (     ) yesterday.",that Paul took,which Paul took,,【解説】〈目的格の関係代名詞〉 完成した文：These are the photos that Paul took yesterday.
 L10_grammar,sort,"「父はパリで買ったペンを私にくれました。」
 My father gave me the pen [ ＿＿＿ ] in Paris.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -999,7 +999,7 @@ What is the (     ) exciting movie (     ) you've ever seen?",most that,,,【解
 L10_grammar,fill,"「彼女が話すことができる唯一の言語はスペイン語です。」 (3語)
 (     ) (     ) language (     ) she can speak is Spanish.",The only that,,,【解説】完成した文：The only language that she can speak is Spanish.
 L10_grammar,fill,"「あれは私たちが今までに登った中でいちばん高い山です。」 (2語)
-That is the (     ) mountain (     ) we have ever climbed.",highest that,,,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：That is the highest mountain that we have ever climbed.
+That is the (     ) mountain (     ) we have ever climbed.",highest that,tallest that,,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：That is the highest mountain that we have ever climbed.
 L10_grammar,fill,"「ジュリアは私がパーティーで会った最初の人でした。」 (2語)
 Julia was the (     ) person (     ) I met at the party.",first that,,,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：Julia was the first person that I met at the party.
 L10_grammar,fill,"「あれは彼らが作った中で最もよい製品の１つです。」 (3語)
@@ -1009,7 +1009,7 @@ She will spend (     ) (     ) money (     ) she has saved.",all the that,,,【�
 L10_grammar,fill,"「ゾウはジャンプできない唯一の動物なのですか。」 (2語)
 Is an elephant the (     ) animal (     ) cannot jump?",only that,,,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：Is an elephant the only animal that cannot jump?
 L10_grammar,fill,"「私たちは昨年の夏に訪れたのと同じ公園に行く予定です。」 (2語)
-We will go to the (     ) park (     ) we visited last summer.",same that,,,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：We will go to the same park that we visited last summer.
+We will go to the (     ) park (     ) we visited last summer.",same that,same as,,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：We will go to the same park that we visited last summer.
 L10_grammar,choice,"「デイビッドは私たちに，彼が持っている英語の本を全部見せてくれました。」
 David showed us ( ) the English books that he had.
 空所に入る語句を選びなさい。",all,,all|every|much,【解説】〈関係代名詞 that が好まれる場合〉 完成した文：David showed us all the English books that he had.
@@ -1050,19 +1050,19 @@ L11_grammar,fill,"「自転車に乗ることはリサには難しいです。�
 L11_grammar,fill,"「私はジャックに彼のカメラを貸してくれるように頼みました。」 (2語)
 I (     ) Jack (     ) lend me his camera.",asked to,,,【解説】完成した文：I asked Jack to lend me his camera.
 L11_grammar,fill,"「先生は生徒たちが外出することを許可しませんでした。」 (3語)
-The teacher (     ) (     ) the students (     ) go out.",didn't allow to,,,【解説】完成した文：The teacher didn't allow the students to go out.
+The teacher (     ) (     ) the students (     ) go out.",didn't allow to,didn't permit to,,【解説】完成した文：The teacher didn't allow the students to go out.
 L11_grammar,sort,"「クリスがその質問に答えることは簡単でしょう。」
 It will be easy [ ＿＿＿ ] the question.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",for Chris to answer,,answer|Chris|for|to,【解説】完成した文：It will be easy for Chris to answer the question.
 L11_grammar,fill,"「私は姉に夕食を作ってくれるように頼むつもりです。」 (2語)
-I'll (     ) my sister (     ) cook dinner.",ask to,,,【解説】〈SVO ＋ to ＋動詞の原形〉 完成した文：I'll ask my sister to cook dinner.
+I'll (     ) my sister (     ) cook dinner.",ask to,tell to,,【解説】〈SVO ＋ to ＋動詞の原形〉 完成した文：I'll ask my sister to cook dinner.
 L11_grammar,sort,"「私にとってこの仕事を明日までに終えることは不可能です。」
 It is impossible [ ＿＿＿ ] this job by tomorrow.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",for me to finish,,finish|for|me|to,【解説】完成した文：It is impossible for me to finish this job by tomorrow.
 L11_grammar,fill,"「彼は私にもっと野菜を食べるように忠告しました。」 (3語)
-He (     ) (     ) (     ) eat more vegetables.",advised me to,,,【解説】〈SVO ＋ to ＋動詞の原形〉 完成した文：He advised me to eat more vegetables.
+He (     ) (     ) (     ) eat more vegetables.",advised me to,told me to|encouraged me to|urged me to,,【解説】〈SVO ＋ to ＋動詞の原形〉 完成した文：He advised me to eat more vegetables.
 L11_grammar,sort,"「ジュリアは，彼らに自分のパーティーに来てもらいたくないと思っています。」
 Julia doesn't [ ＿＿＿ ] to her party.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1131,9 +1131,9 @@ L11_grammar,choice,"「マイクは給仕係に，ナンシーのためにもう
 Mike had the server ( ) another cup of coffee for Nancy.
 空所に入る語句を選びなさい。",bring,,bring|brought|to bring,【解説】〈使役動詞＋ O ＋原形不定詞〉 完成した文：Mike had the server bring another cup of coffee for Nancy.
 L11_grammar,fill,"「私の母は，毎朝私にコップ 1 杯の牛乳を飲ませます。」 (2語)
-My mother (     ) me (     ) a glass of milk every morning.",makes drink,makes have,,【解説】完成した文：My mother makes me drink a glass of milk every morning.
+My mother (     ) me (     ) a glass of milk every morning.",makes drink,makes have|has drink,,【解説】完成した文：My mother makes me drink a glass of milk every morning.
 L11_grammar,fill,"「ジュリエットは私が新しいドレスを選ぶのを手伝ってくれました。」 (3語)
-Juliet (     ) me (     ) (     ) a new dress.",helped to choose,,,【解説】完成した文：Juliet helped me to choose a new dress.
+Juliet (     ) me (     ) (     ) a new dress.",helped to choose,helped choose|helped pick|helped to pick|helped to select,,【解説】完成した文：Juliet helped me to choose a new dress.
 L11_grammar,fill,"「私は店員にドアを開けてもらいました。」 (1語)
 I (     ) the clerk open the door.",had,,,【解説】〈使役動詞＋ O ＋原形不定詞〉 完成した文：I had the clerk open the door.
 L11_grammar,sort,"「スミスさんは夫にいすを直してもらいました。」
@@ -1141,7 +1141,7 @@ L11_grammar,sort,"「スミスさんは夫にいすを直してもらいまし�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Mrs. Smith had her husband,,had|her husband|Mrs. Smith,【解説】完成した文：Mrs. Smith had her husband repair her chair.
 L11_grammar,fill,"「私は彼女に店まで連れて行ってもらうつもりです。」 (2語)
-I will get her (     ) (     ) me to the store.",to take,,,【解説】〈get ＋ O ＋ to ＋動詞の原形 / help ＋ O ＋（to ＋）動詞の原形〉 完成した文：I will get her to take me to the store.
+I will get her (     ) (     ) me to the store.",to take,to drive|to bring|to guide,,【解説】〈get ＋ O ＋ to ＋動詞の原形 / help ＋ O ＋（to ＋）動詞の原形〉 完成した文：I will get her to take me to the store.
 L11_grammar,fill,"「アンとケンにパーティーに来てもらいましょう。」 (2語)
 Let's get Ann and Ken (     ) (     ) to the party.",to come,,,【解説】〈get ＋ O ＋ to ＋動詞の原形 / help ＋ O ＋（to ＋）動詞の原形〉 完成した文：Let's get Ann and Ken to come to the party.
 L11_grammar,sort,"「彼の手紙を読んでジュリアは学生時代を思い出しました。」
@@ -1149,7 +1149,7 @@ His letter [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",made Julia remember her school days,,her|Julia|made|remember|school days,【解説】完成した文：His letter made Julia remember her school days.
 L11_grammar,fill,"「母は私がこのアップルパイを焼くのを手伝ってくれました。」 (2語)
-My mother (     ) me to (     ) this apple pie.",helped bake,helped cook,,【解説】〈get ＋ O ＋ to ＋動詞の原形 / help ＋ O ＋（to ＋）動詞の原形〉 完成した文：My mother helped me to bake this apple pie.
+My mother (     ) me to (     ) this apple pie.",helped bake,helped cook|helped make,,【解説】〈get ＋ O ＋ to ＋動詞の原形 / help ＋ O ＋（to ＋）動詞の原形〉 完成した文：My mother helped me to bake this apple pie.
 L11_grammar,sort,"「私は先生に作文をチェックしてもらいました。」
 I got [ ＿＿＿ ] my essay.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1166,22 +1166,22 @@ L12_grammar,choice,"「私は誰が最初にそれをするのか知りません
 I don't know ( ) will do it first.
 空所に入る語句を選びなさい。",who,,what|when|who,【解説】〈間接疑問〉 完成した文：I don't know who will do it first.
 L12_grammar,fill,"「私は彼女が何を考えていたのか想像もつきません。」 (4語)
-I cannot imagine (     ) (     ) (     ) (     ).",what she was thinking,,,【解説】完成した文：I cannot imagine what she was thinking.
+I cannot imagine (     ) (     ) (     ) (     ).",what she was thinking,what she had been thinking|what she thought,,【解説】完成した文：I cannot imagine what she was thinking.
 L12_grammar,fill,"「私は，彼がどうやってこの問題を解くのか知りたいと思いました。」 (3語)
-I wanted to know (     ) (     ) (     ) solve this problem.",how he would,,,【解説】完成した文：I wanted to know how he would solve this problem.
+I wanted to know (     ) (     ) (     ) solve this problem.",how he would,how he could|how he might,,【解説】完成した文：I wanted to know how he would solve this problem.
 L12_grammar,fill,"次の文と同じ意味になるようにしなさい。（2語）
 How old are you?
 ➔ May I ask how old (     ) (     )?",you are,,,【解説】完成した文：May I ask how old you are?
 L12_grammar,fill,"「彼女に，どこでそれを買ったのかたずねましょう。」 (2語)
-Let's ask her (     ) she (     ) it.",where bought,,,【解説】〈間接疑問〉 完成した文：Let's ask her where she bought it.
+Let's ask her (     ) she (     ) it.",where bought,where got|where purchased,,【解説】〈間接疑問〉 完成した文：Let's ask her where she bought it.
 L12_grammar,fill,"次の文と同じ意味になるようにしなさい。（2語）
 What happened in that house?
 ➔ I want to know (     ) (     ) in that house.",what happened,,,【解説】完成した文：I want to know what happened in that house.
 L12_grammar,fill,"次の文と同じ意味になるようにしなさい。（3語）
 Why did he say such a thing?
-➔ I wonder (     ) (     ) (     ) such a thing.",why he said,,,【解説】完成した文：I wonder why he said such a thing.
+➔ I wonder (     ) (     ) (     ) such a thing.",why he said,why he had said,,【解説】完成した文：I wonder why he said such a thing.
 L12_grammar,fill,"「私は誰がその窓を割ったのか知りません。」 (2語)
-I don't know (     ) (     ) the window.",who broke,,,【解説】〈間接疑問〉 完成した文：I don't know who broke the window.
+I don't know (     ) (     ) the window.",who broke,who smashed,,【解説】〈間接疑問〉 完成した文：I don't know who broke the window.
 L12_grammar,fill,"次の文と同じ意味になるようにしなさい。（3語）
 Who is he?
 ➔ No one knew (     ) (     ) (     ).",who he was,,,【解説】完成した文：No one knew who he was.
@@ -1215,7 +1215,7 @@ Chris can read Japanese, ( ) he?
 L12_grammar,fill,"「昨夜地震がありましたよね。」 (2語)
 There was an earthquake last night, (     ) (     )?",wasn't there,,,"【解説】完成した文：There was an earthquake last night, wasn't there?"
 L12_grammar,fill,"「ドアを閉めてくれますよね。」 (2語)
-Close the door, (     ) (     )?",will you,,,"【解説】完成した文：Close the door, will you?"
+Close the door, (     ) (     )?",will you,would you|won't you|can you|could you,,"【解説】完成した文：Close the door, will you?"
 L12_grammar,choice,"「あなたはそのカメラを買いませんでしたよね。」
 You didn't buy the camera, ( )?
 空所に入る語句を選びなさい。",did you,,did you|didn't you|do you,"【解説】〈付加疑問：前文が否定文の場合〉 完成した文：You didn't buy the camera, did you?"
@@ -1231,7 +1231,7 @@ You have been there before, (     ) you?",haven't,,,"【解説】〈付加疑問
 L12_grammar,fill,"「明日ピクニックに行きましょうね。」 (1語)
 Let's go on a picnic tomorrow, (     ) we?",shall,,,"【解説】〈付加疑問：現在完了の場合など〉 完成した文：Let's go on a picnic tomorrow, shall we?"
 L12_grammar,fill,"「エアコンを切ってくださいね。」 (1語)
-Turn off the air conditioner, (     ) you?",will,,,"【解説】〈付加疑問：現在完了の場合など〉 完成した文：Turn off the air conditioner, will you?"
+Turn off the air conditioner, (     ) you?",will,would|won't|can|could,,"【解説】〈付加疑問：現在完了の場合など〉 完成した文：Turn off the air conditioner, will you?"
 L12_grammar,choice,"「アンを見かけたら，部屋を掃除するように言ってね。」
 If you ( ) Ann, tell her to clean her room.
 空所に入る語句を選びなさい。",see,,see|saw|will see,"【解説】〈直説法と仮定法〉 完成した文：If you see Ann, tell her to clean her room."
@@ -1239,22 +1239,22 @@ L12_grammar,choice,"「もし明日晴れなら，私はトムとハイキング
 If it ( ) fine tomorrow, I will go hiking with Tom.
 空所に入る語句を選びなさい。",is,,be|is|will be,"【解説】〈直説法と仮定法〉 完成した文：If it is fine tomorrow, I will go hiking with Tom."
 L12_grammar,fill,"「もう少し暖かければ，子供たちが外で遊べるのに。」 (2語)
-If it (     ) a little warmer, the children (     ) play outside.",were could,,,"【解説】完成した文：If it were a little warmer, the children could play outside."
+If it (     ) a little warmer, the children (     ) play outside.",were could,was could|were would|was would,,"【解説】完成した文：If it were a little warmer, the children could play outside."
 L12_grammar,choice,"「忙しくなかったら，私はあなたの宿題を手伝うのですが。」
 If I ( ) not busy, I would help you with your homework.
 空所に入る語句を選びなさい。",were,,be|is|were,"【解説】〈直説法と仮定法〉 完成した文：If I were not busy, I would help you with your homework."
 L12_grammar,fill,"「もしたくさんお金があったら，世界中を旅行するのになあ。」 (2語)
-If I (     ) a lot of money, I (     ) travel all around the world.",had would,,,"【解説】完成した文：If I had a lot of money, I would travel all around the world."
+If I (     ) a lot of money, I (     ) travel all around the world.",had would,had could,,"【解説】完成した文：If I had a lot of money, I would travel all around the world."
 L12_grammar,fill,"「彼女の名前を思い出せたら，彼女に話しかけるのですが。」 (2語)
 I (     ) talk to her if I (     ) remember her name.",would could,,,【解説】完成した文：I would talk to her if I could remember her name.
 L12_grammar,fill,"「もっと自由な時間があったらよいのになあ。」 (2語)
 I (     ) I (     ) more free time.",wish had,,,【解説】完成した文：I wish I had more free time.
 L12_grammar,fill,"「ジェーンはまるで私の上司であるかのように話します。」 (2語)
-Jane talks (     ) if she (     ) my boss.",as were,,,【解説】完成した文：Jane talks as if she were my boss.
+Jane talks (     ) if she (     ) my boss.",as were,as was,,【解説】完成した文：Jane talks as if she were my boss.
 L12_grammar,fill,"「もしその DVD を持っていたら，お貸しするのですが。」 (1語)
 If I (     ) that DVD, I would lend it to you.",had,,,"【解説】〈仮定法過去〉 完成した文：If I had that DVD, I would lend it to you."
 L12_grammar,fill,"「もし時間があれば，あなたとパーティーに行くかもしれませんが。」 (1語)
-If I had time, I (     ) go to the party with you.",might,,,"【解説】〈仮定法過去〉 完成した文：If I had time, I might go to the party with you."
+If I had time, I (     ) go to the party with you.",might,could|would,,"【解説】〈仮定法過去〉 完成した文：If I had time, I might go to the party with you."
 L12_grammar,sort,"「スペイン語が話せたら，彼らのグループに参加できるのですが。」
 [ ＿＿＿ ] speak Spanish, I could join their group.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1301,7 +1301,7 @@ L1_applied,sort,"「早くしなさい，さもなければバスに乗り遅れ
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",be quick or you'll miss the bus,,be|quick|or|you'll|miss|the|bus,"【解説】Key Point 1-1 の例文：Be quick, or you'll miss the bus."
 L1_applied,fill,"「宿題を早く終えなさい，そうしないとテレビゲームができませんよ。」 (2語)
-(     ) your homework soon, (     ) you can't play video games.",Finish or,,,"【解説】完成した文：Finish your homework soon, or you can't play video games."
+(     ) your homework soon, (     ) you can't play video games.",Finish or,Finish otherwise|Finish or else,,"【解説】完成した文：Finish your homework soon, or you can't play video games."
 L1_applied,sort,"「妹〔姉〕がテレビを見ている間に，私は宿題を終わらせました。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",while my sister was watching TV I finished my homework,,while|my|sister|was|watching|TV|I|finished|my|homework,"【解説】Key Point 1-2 の例文：While my sister was watching TV, I finished my homework."
@@ -1309,7 +1309,7 @@ L1_applied,sort,"「彼女はスペイン語を話しますか，それとも英
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",does she speak Spanish or English,,does|she|speak|Spanish|or|English,【解説】Key Point 1-1 の例文：Does she speak Spanish or English?
 L1_applied,fill,"「私が帰宅した時，弟たちはマンガの本を読んでいました。」 (3語)
-(     ) (     ) (     ) home, my brothers were reading comic books.",When I came,When I got,,"【解説】完成した文：When I came home, my brothers were reading comic books."
+(     ) (     ) (     ) home, my brothers were reading comic books.",When I came,When I got|When I returned|When I arrived|When I came back|As I came|As I got|When I reached,,"【解説】完成した文：When I came home, my brothers were reading comic books."
 L1_applied,sort,"「妹が生まれた時，私は５歳でした。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",when my sister was born I was five years old,,when|my|sister|was|born|I|was|five|years|old,"【解説】Key Point 1-2 の例文：When my sister was born, I was five years old."
@@ -1317,7 +1317,7 @@ L1_applied,sort,"「ジャネットはとても上手に歌うことができま
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Janet can sing very well but she's very shy,,Janet|can|sing|very|well|but|she's|very|shy,"【解説】Key Point 1-1 の例文：Janet can sing very well, but she's very shy."
 L1_applied,fill,"「赤ちゃんが眠っている間に，彼女の母親は昼食を作りました。」 (3語)
-(     ) the baby (     ) (     ), her mother made lunch.",While was sleeping,,,"【解説】完成した文：While the baby was sleeping, her mother made lunch."
+(     ) the baby (     ) (     ), her mother made lunch.",While was sleeping,While was asleep|When was sleeping|As was sleeping,,"【解説】完成した文：While the baby was sleeping, her mother made lunch."
 L1_applied,sort,"「テストをやり終えたあと，私は友達と校庭で遊びました。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",after I finished the test I played with my friends in the schoolyard,,after|I|finished|the|test|I|played|with|my|friends|in|the|schoolyard,"【解説】Key Point 1-2 の例文：After I finished the test, I played with my friends in the schoolyard."
@@ -1325,7 +1325,7 @@ L1_applied,sort,"「今起きなさい，そうすれば学校に間に合うで
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",get up now and you'll be in time for school,,get|up|now|and|you'll|be|in|time|for|school,"【解説】Key Point 1-1 の例文：Get up now, and you'll be in time for school."
 L1_applied,fill,"「あなたはここに来る前はどこに住んでいましたか。」 (3語)
-Where did you live (     ) (     ) (     ) here?",before you came,,,【解説】完成した文：Where did you live before you came here?
+Where did you live (     ) (     ) (     ) here?",before you came,before you got|before you arrived|before you moved,,【解説】完成した文：Where did you live before you came here?
 L1_applied,sort,"「新しい妹に会った時，私はとてもうれしかったです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I was very happy when I met my new sister,,I|was|very|happy|when|I|met|my|new|sister,【解説】Key Point 1-2 の例文：I was very happy when I met my new sister.
@@ -1396,7 +1396,7 @@ L2_applied,fill,"【全文入力】次の文を指示にしたがって書き換
 Why don’t we go to that new coffee shop?
 （shall を用いて同じ内容を表す文に）",Shall we go to that new coffee shop?,,,【解説】完成した文：Shall we go to that new coffee shop?
 L2_applied,fill,"「私たちは 10 時前に駅に到着しなければなりません。」 (3語)
-We (     ) (     ) (     ) at the station before ten o'clock.",have to arrive,,,【解説】完成した文：We have to arrive at the station before ten o'clock.
+We (     ) (     ) (     ) at the station before ten o'clock.",have to arrive,must arrive|need to arrive,,【解説】完成した文：We have to arrive at the station before ten o'clock.
 L2_applied,fill,"「私は来年，オーストラリアに行かなければなりません。」 (3語)
 I (     ) (     ) (     ) go to Australia next year.",will have to,,,【解説】完成した文：I will have to go to Australia next year.
 L3_applied,sort,"「私は彼女の誕生日にこの本を贈るつもりです。」
@@ -1462,9 +1462,9 @@ L3_applied,sort,"「その写真を見せていただけますか。」
 L3_applied,fill,"【全文入力】「私はその本がとてもやさしいとわかりました。」を英語にし、全文を入力しなさい：
 （ヒント：find を使う）",I found the book very easy.,,,【解説】完成した文：I found the book very easy.
 L3_applied,fill,"「牛乳は私たちを丈夫にすると思います。」 (2語)
-I think milk (     ) (     ) strong.",makes us,,,【解説】完成した文：I think milk makes us strong.
+I think milk (     ) (     ) strong.",makes us,keeps us,,【解説】完成した文：I think milk makes us strong.
 L3_applied,fill,"「ジャネットは彼にクッキーをあげました。」 (2語)
-Janet (     ) (     ) some cookies.",gave him,,,【解説】完成した文：Janet gave him some cookies.
+Janet (     ) (     ) some cookies.",gave him,handed him,,【解説】完成した文：Janet gave him some cookies.
 L4_applied,sort,"「彼らはサッカーをするための場所を探しています。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1495,7 +1495,7 @@ Tom [ ＿＿＿ ] Africa.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",decided to work for children in,,work|children|decided|in|to|for,【解説】完成した文：Tom decided to work for children in Africa.
 L4_applied,fill,"「A：あなたはなぜ毎日，早起きするのですか。 B：車を洗うためです。」 (3語)
-A： (     ) do you get up early every day? B： (     ) (     ) my car.",Why To wash,,,【解説】完成した文：A：Why do you get up early every day? B：To wash my car.
+A： (     ) do you get up early every day? B： (     ) (     ) my car.",Why To wash,Why To clean|Why In order to wash,,【解説】完成した文：A：Why do you get up early every day? B：To wash my car.
 L4_applied,sort,"「大事なことは他の人々のために一生懸命働くことです。」
 [ ＿＿＿ ] hard for other people.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1515,7 +1515,7 @@ I visited John [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",in order to borrow some books,,borrow|in|order|some books|to,【解説】完成した文：I visited John in order to borrow some books.
 L4_applied,fill,"「私はその本を手に入れることができてうれしいです。」 (2語)
-I am glad (     ) (     ) the book.",to get,,,【解説】完成した文：I am glad to get the book.
+I am glad (     ) (     ) the book.",to get,to have,,【解説】完成した文：I am glad to get the book.
 L4_applied,sort,"「ユキはドレスを買うためにデパートへ行きました。」
 Yuki went to the department store [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1542,7 +1542,7 @@ L5_applied,sort,"「私たちの研究を手伝ってくださってありがと
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",thank you for helping us with our research,,for|helping|our|research|thank|us|with|you,【解説】完成した文：Thank you for helping us with our research.
 L5_applied,fill,"「私の姉は子供たちの世話をするのが大好きです。」 (2語)
-My sister (     ) (     ) after children.",loves looking,likes looking,,【解説】完成した文：My sister loves looking after children.
+My sister (     ) (     ) after children.",loves looking,likes looking|enjoys looking|likes to look|loves to look,,【解説】完成した文：My sister loves looking after children.
 L5_applied,sort,"「私は走るのをやめて，公園を歩くことにしました。」
 [ ＿＿＿ ] the park.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1552,7 +1552,7 @@ L5_applied,sort,"「あなたと仕事をするのを楽しみにしています
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I'm looking forward to working with you,,I'm|with|forward|working|to|looking|you,【解説】完成した文：I'm looking forward to working with you.
 L5_applied,fill,"「あなたはテレビを見る前に宿題をやらなければなりません。」 (2語)
-You have to do your homework (     ) (     ) TV.",before watching,,,【解説】完成した文：You have to do your homework before watching TV.
+You have to do your homework (     ) (     ) TV.",before watching,before you watch,,【解説】完成した文：You have to do your homework before watching TV.
 L5_applied,sort,"「新しい場所を訪ねるのはとても楽しいです。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1571,7 +1571,7 @@ L5_applied,sort,"「私の母の仕事はテニスを教えることです。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",my mother's job is teaching tennis,,my|mother's|job|is|teaching|tennis,【解説】Key Point 5-1 の例文：My mother's job is teaching tennis.
 L5_applied,fill,"「ジョンのお気に入りの気晴らしはクロスワードパズルをすることです。」 (2語)
-John's favorite pastime (     ) (     ) crosswords.",is doing,,,【解説】完成した文：John's favorite pastime is doing crosswords.
+John's favorite pastime (     ) (     ) crosswords.",is doing,is solving,,【解説】完成した文：John's favorite pastime is doing crosswords.
 L5_applied,sort,"「マイクは折り鶴を折るのが得意です。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",Mike is good at folding paper cranes,,Mike|is|good|at|folding|paper|cranes,【解説】Key Point 5-2 の例文：Mike is good at folding paper cranes.
@@ -1605,7 +1605,7 @@ L6_applied,sort,"「何頭のクマが昨年この山で捕まえられたので
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",how many bears were caught on this mountain,,bears|caught|how|many|on|this mountain|were,【解説】完成した文：How many bears were caught on this mountain last year?
 L6_applied,fill,"「それらの箱は隣の部屋に運ばれました。」 (2語)
-Those boxes (     ) (     ) to the next room.",were carried,were taken,,【解説】完成した文：Those boxes were carried to the next room.
+Those boxes (     ) (     ) to the next room.",were carried,were taken|were moved|were brought|were delivered,,【解説】完成した文：Those boxes were carried to the next room.
 L6_applied,sort,"「この有名なホテルは 1933 年に建てられました。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1635,7 +1635,7 @@ These birds [ ＿＿＿ ] a famous scientist a few years ago.
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",were discovered by,,by|discovered|were,【解説】完成した文：These birds were discovered by a famous scientist a few years ago.
 L6_applied,fill,"「部屋にいた全員がその大きな音に驚きました。」 (3語)
-All the people in the room (     ) (     ) (     ) the loud sound.",were surprised at,were surprised by,,【解説】完成した文：All the people in the room were surprised at the loud sound.
+All the people in the room (     ) (     ) (     ) the loud sound.",were surprised at,were surprised by|were startled by|were shocked by|were startled at|were shocked at|were amazed by|were amazed at|were astonished at|were astonished by,,【解説】完成した文：All the people in the room were surprised at the loud sound.
 L6_applied,sort,"「多くのコーヒーショップで紙コップが使われています。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",paper cups are used in many coffee shops,,paper|cups|are|used|in|many|coffee|shops,【解説】Key Point 6-1 の例文：Paper cups are used in many coffee shops.
@@ -1720,9 +1720,9 @@ L7_applied,sort,"「ケンは１時間ずっとネットサーフィンをして
 L7_applied,fill,"【全文入力】「ジムと私は 2015 年以来の知り合いです。」を英語にし、全文を入力しなさい：
 （ヒント：each other を使う）",Jim and I have known each other since 2015.,,,【解説】完成した文：Jim and I have known each other since 2015.
 L7_applied,fill,"「医師たちは昨晩からずっと忙しいです。」 (3語)
-The doctors (     ) (     ) (     ) since last night.",have been busy,,,【解説】完成した文：The doctors have been busy since last night.
+The doctors (     ) (     ) (     ) since last night.",have been busy,have been occupied,,【解説】完成した文：The doctors have been busy since last night.
 L7_applied,fill,"「シュンはもう宿題を終えてしまったのですか。」 (3語)
-(     ) Shun (     ) his homework (     )?",Has finished yet,Has done yet,,【解説】完成した文：Has Shun finished his homework yet?
+(     ) Shun (     ) his homework (     )?",Has finished yet,Has done yet|Has completed yet,,【解説】完成した文：Has Shun finished his homework yet?
 L8_applied,sort,"「その計画に賛成する者もいれば，そうでない者もいました。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1767,7 +1767,7 @@ L8_applied,sort,"「社長自ら入口でお客様を迎えました。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",the president himself welcomed the guest at the entrance,,the|president|himself|welcomed|the|guest|at|the|entrance,【解説】Key Point 8-3 の例文：The president himself welcomed the guest at the entrance.
 L8_applied,fill,"「若い時，私自身が同じことをしました。」 (1語)
-I (     ) did the same thing when I was young.",myself,,,【解説】完成した文：I myself did the same thing when I was young.
+I (     ) did the same thing when I was young.",myself,personally,,【解説】完成した文：I myself did the same thing when I was young.
 L8_applied,sort,"「私が夕食を作った時に，母はいくつか良い助言をくれました。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",my mother gave me some good advice when I made dinner,,my|mother|gave|me|some|good|advice|when|I|made|dinner,【解説】Key Point 8-1 の例文：My mother gave me some good advice when I made dinner.
@@ -1812,7 +1812,7 @@ L9_applied,sort,"「私は今朝，デイビッドから胸をわくわくさせ
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I received some exciting news from David,,news|exciting|received|David|I|from|some,【解説】完成した文：I received some exciting news from David this morning.
 L9_applied,fill,"「パトリックは，隣に立っている女の子に向かってにっこりしました。」 (2語)
-Patrick smiled at the girl (     ) (     ) to him.",standing next,,,【解説】完成した文：Patrick smiled at the girl standing next to him.
+Patrick smiled at the girl (     ) (     ) to him.",standing next,sitting next,,【解説】完成した文：Patrick smiled at the girl standing next to him.
 L9_applied,sort,"「箱の中の DVD は私の兄のものです。」
 [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1830,7 +1830,7 @@ L9_applied,sort,"「朝食にはゆで卵とスクランブルエッグのどち
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",which would you like for breakfast a boiled egg or scrambled eggs,,which|would|you|like|for|breakfast|a|boiled|egg|or|scrambled|eggs,"【解説】Key Point 9-2 の例文：Which would you like for breakfast, a boiled egg or scrambled eggs?"
 L9_applied,fill,"「このお茶はあそこで柔道の練習をしている少年たちのためのものです。」 (1語)
-This tea is for the boys (     ) judo over there.",practicing,,,【解説】完成した文：This tea is for the boys practicing judo over there.
+This tea is for the boys (     ) judo over there.",practicing,practising|doing,,【解説】完成した文：This tea is for the boys practicing judo over there.
 L9_applied,sort,"「私たちは友人にすすめられるよいレストランを探しています。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",we are looking for a good restaurant to recommend to our friends,,we|are|looking|for|a|good|restaurant|to|recommend|to|our|friends,【解説】Key Point 9-1 の例文：We are looking for a good restaurant to recommend to our friends.
@@ -1885,7 +1885,7 @@ L10_applied,sort,"「私はできるだけ早く確認しなければならな�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I've got an e-mail I have to check as soon as possible,,I've|got|an|e-mail|I|have|to|check|as|soon|as|possible,【解説】Key Point 10-2 の例文：I've got an e-mail I have to check as soon as possible.
 L10_applied,fill,"「それは老婆に変えられた女の子の物語です。」 (3語)
-That is a story about a girl (     ) (     ) (     ) into an old woman.",who was changed,that was changed,,【解説】完成した文：That is a story about a girl who was changed into an old woman.
+That is a story about a girl (     ) (     ) (     ) into an old woman.",who was changed,that was changed|who was turned|that was turned,,【解説】完成した文：That is a story about a girl who was changed into an old woman.
 L10_applied,sort,"「これは彼女が英語で読んだ最初の小説です。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",this is the first novel that she read in English,,this|is|the|first|novel|that|she|read|in|English,【解説】Key Point 10-3 の例文：This is the first novel that she read in English.
@@ -1932,7 +1932,7 @@ L11_applied,sort,"「私は次にどんな映画を見たらよいか考えて�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",I'm wondering what movie to see next,,what|wondering|next|to|I'm|see|movie,【解説】完成した文：I'm wondering what movie to see next.
 L11_applied,fill,"「彼女は私に彼女のかばんを部屋に運んでくれるように頼みました。」 (3語)
-She (     ) (     ) (     ) carry her bag to her room.",asked me to,,,【解説】完成した文：She asked me to carry her bag to her room.
+She (     ) (     ) (     ) carry her bag to her room.",asked me to,wanted me to|told me to,,【解説】完成した文：She asked me to carry her bag to her room.
 L11_applied,sort,"「何か助けが必要な時には私に知らせてください。」
 Please [ ＿＿＿ ].
 カードを正しい順にならべて、英文を完成させなさい。
@@ -1942,7 +1942,7 @@ L11_applied,sort,"「私の母は毎朝，私に新鮮なヨーグルトを食�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",my mother makes me eat fresh yogurt,,fresh yogurt|me|my mother|eat|makes,【解説】完成した文：My mother makes me eat fresh yogurt every morning.
 L11_applied,fill,"「警察がその窓を打ち破ることは必要でした。」 (2語)
-It was (     ) (     ) the police to break the window.",necessary for,,,【解説】完成した文：It was necessary for the police to break the window.
+It was (     ) (     ) the police to break the window.",necessary for,essential for|important for|vital for,,【解説】完成した文：It was necessary for the police to break the window.
 L11_applied,sort,"「あなたがその会議に出席する必要はありません。」
 It isn't [ ＿＿＿ ] attend the meeting.
 カードを正しい順にならべて、英文を完成させなさい。
@@ -2019,7 +2019,7 @@ L12_applied,sort,"「なぜサムが私の誘いを断ったのか教えてく�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",can you tell me why Sam refused my invitation,,can|you|tell|me|why|Sam|refused|my|invitation,【解説】Key Point 12-1 の例文：Can you tell me why Sam refused my invitation?
 L12_applied,fill,"「もし私が 10 歳若かったら，その試合に参加するのですが。」 (2語)
-If I (     ) ten years younger, I (     ) take part in the game.",were would,,,"【解説】完成した文：If I were ten years younger, I would take part in the game."
+If I (     ) ten years younger, I (     ) take part in the game.",were would,was would|were could|was could,,"【解説】完成した文：If I were ten years younger, I would take part in the game."
 L12_applied,sort,"「今日はこの浜辺にはたくさんの人がいますよね。」
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",there are a lot of people on this beach today aren't there,,there|are|a|lot|of|people|on|this|beach|today|aren't|there,"【解説】Key Point 12-2 の例文：There are a lot of people on this beach today, aren't there?"
@@ -2032,7 +2032,7 @@ L12_applied,sort,"「誰がこのバースデーケーキを作ったのか知�
 カードを正しい順にならべて、英文を完成させなさい。
 なお、文頭に来る語も小文字で表記してある。",do you know who made this birthday cake,,do|you|know|who|made|this|birthday|cake,【解説】Key Point 12-1 の例文：Do you know who made this birthday cake?
 L12_applied,fill,"「〈彼女の学校はいつ始まるのか〉」 (3語)
-He asked Mika (     ) her school (     ) (     ).",when would start,when would begin,,【解説】完成した文：He asked Mika when her school would start .
+He asked Mika (     ) her school (     ) (     ).",when would start,when would begin|when would open,,【解説】完成した文：He asked Mika when her school would start .
 L1_read,fill,"「漫画を通じて，私たちは日本と日本文化について多くのことを学ぶことができます。」
 Through manga, we can learn many ( thing ) about Japan and its culture.
 カッコ内の語を適切な形にして入力しなさい。",things,,,"【解説】thing：物，事。（本文では things）
